@@ -313,6 +313,20 @@
       "topic": ""
     },
     {
+      "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "score": 48,
+      "fetched_at": "2026-11-30",
+      "source": "TechCrunch",
+      "companies": [
+        "openai",
+        "anthropic"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "Amazon is reportedly in talks to end Muse AI shopping block",
       "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
       "score": 47,
@@ -10450,6 +10464,19 @@
       "topic": ""
     },
     {
+      "title": "Nvidia is reportedly considering \u2018sweeping changes\u2019 to its board following the Jensen Huang crisis",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "score": 20,
+      "fetched_at": "2026-11-30",
+      "source": "TechCrunch",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
+      "topic": ""
+    },
+    {
       "title": "The Open Source Community is backing OpenEnv for Agentic RL",
       "url": "https://huggingface.co/blog/openenv-agentic-rl",
       "score": 19,
@@ -17546,6 +17573,19 @@
       ],
       "company": "",
       "topic": "agentic"
+    },
+    {
+      "title": "China\u2019s new export rules may block US access to robotics hardware",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "score": 11,
+      "fetched_at": "2026-11-30",
+      "source": "Ars Technica",
+      "companies": [],
+      "topics": [
+        "robotics"
+      ],
+      "company": "",
+      "topic": "robotics"
     },
     {
       "title": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
@@ -25290,6 +25330,19 @@
       "topics": [
         "agentic"
       ]
+    },
+    {
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "score": 51,
+      "file": "_posts/2026-11-30-a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world.md",
+      "posted_at": "2026-11-30",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": [
+        "coding"
+      ]
     }
   ],
   "daily_usage": [
@@ -26904,8 +26957,8 @@
     },
     {
       "date": "2026-11-30",
-      "posts": 0,
-      "items_processed": 7457,
+      "posts": 1,
+      "items_processed": 9947,
       "estimated_tokens": 0
     }
   ]
