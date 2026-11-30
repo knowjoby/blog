@@ -1,45 +1,5 @@
 [
   {
-    "ran_at": "2026-11-18 01:11:57 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 13,
-    "posts_created": 2,
-    "queued": 11,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 13
-      },
-      "rss": {
-        "raw": 2448,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 13
-      }
-    },
-    "posts": [
-      {
-        "title": "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
-        "file": "_posts/2026-11-17-googles-spark-ai-agent-becomes-tasks-and-now-its-free.md",
-        "score": 57,
-        "tags": [
-          "google",
-          "agentic"
-        ]
-      },
-      {
-        "title": "Meta is testing a new standalone messaging app called Direct",
-        "file": "_posts/2026-11-17-meta-is-testing-a-new-standalone-messaging-app-called-direct.md",
-        "score": 55,
-        "tags": [
-          "meta"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-11-18 07:45:54 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 15,
@@ -1201,6 +1161,28 @@
         "feeds_ok": 9,
         "feeds_failed": 1,
         "candidates": 2
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-11-30 15:08:19 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 24,
+    "posts_created": 0,
+    "queued": 24,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 24
+      },
+      "rss": {
+        "raw": 2484,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 24
       }
     },
     "posts": []
