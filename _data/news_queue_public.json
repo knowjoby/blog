@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-11-30T09:38:19.499325+00:00",
-  "pending_count": 1478,
+  "updated_at_utc": "2026-11-30T20:50:11.761217+00:00",
+  "pending_count": 1493,
   "pending": [
     {
       "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
@@ -12,6 +12,32 @@
         "nvidia"
       ],
       "topics": []
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "score": 49,
+      "fetched_at": "2026-11-30",
+      "source": "The Verge",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "score": 46,
+      "fetched_at": "2026-11-30",
+      "source": "MIT Tech Review",
+      "companies": [
+        "meta",
+        "mistral",
+        "huggingface"
+      ],
+      "topics": [
+        "robotics"
+      ]
     },
     {
       "title": "Jensen Huang scheduled to testify before Congress this week",
@@ -37,6 +63,17 @@
       "topics": []
     },
     {
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "score": 30,
+      "fetched_at": "2026-11-30",
+      "source": "TechCrunch",
+      "companies": [
+        "apple"
+      ],
+      "topics": []
+    },
+    {
       "title": "OpenAI public policy agenda",
       "url": "https://openai.com/index/public-policy-agenda",
       "score": 30,
@@ -46,6 +83,30 @@
         "openai"
       ],
       "topics": []
+    },
+    {
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "score": 30,
+      "fetched_at": "2026-11-30",
+      "source": "Ars Technica",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "score": 29,
+      "fetched_at": "2026-11-30",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
     },
     {
       "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
@@ -58,6 +119,19 @@
       ],
       "topics": [
         "agentic"
+      ]
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "score": 26,
+      "fetched_at": "2026-11-30",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
       ]
     },
     {
@@ -98,6 +172,39 @@
       "topics": [
         "reasoning"
       ]
+    },
+    {
+      "title": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
+      "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+      "score": 24,
+      "fetched_at": "2026-11-30",
+      "source": "VentureBeat",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "score": 24,
+      "fetched_at": "2026-11-30",
+      "source": "TechCrunch",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "score": 24,
+      "fetched_at": "2026-11-30",
+      "source": "TechCrunch",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
     },
     {
       "title": "OpenAI supports California’s bill to advance youth AI safety",
@@ -166,6 +273,28 @@
       "topics": []
     },
     {
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "score": 24,
+      "fetched_at": "2026-11-30",
+      "source": "Ars Technica",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "score": 24,
+      "fetched_at": "2026-11-30",
+      "source": "Ars Technica",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": []
+    },
+    {
       "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
       "url": "https://huggingface.co/blog/webgpu-kernels",
       "score": 22,
@@ -173,6 +302,39 @@
       "source": "Hugging Face",
       "companies": [
         "huggingface"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "score": 20,
+      "fetched_at": "2026-11-30",
+      "source": "Wired",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "score": 20,
+      "fetched_at": "2026-11-30",
+      "source": "TechCrunch",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "score": 20,
+      "fetched_at": "2026-11-30",
+      "source": "TechCrunch",
+      "companies": [
+        "anthropic"
       ],
       "topics": []
     },
@@ -284,6 +446,17 @@
       "companies": [],
       "topics": [
         "reasoning"
+      ]
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "score": 12,
+      "fetched_at": "2026-11-30",
+      "source": "TechCrunch",
+      "companies": [],
+      "topics": [
+        "ai"
       ]
     },
     {
