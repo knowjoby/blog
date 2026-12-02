@@ -1,36 +1,5 @@
 [
   {
-    "ran_at": "2026-11-19 00:47:52 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 9,
-    "posts_created": 1,
-    "queued": 8,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 9
-      },
-      "rss": {
-        "raw": 2457,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 9
-      }
-    },
-    "posts": [
-      {
-        "title": "The first Nvidia RTX Spark mini PCs launch today from Asus, Dell, and MSI",
-        "file": "_posts/2026-11-18-the-first-nvidia-rtx-spark-mini-pcs-launch-today-from-asus-dell-and-ms.md",
-        "score": 55,
-        "tags": [
-          "nvidia"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-11-19 06:53:04 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 20,
@@ -1158,5 +1127,55 @@
       }
     },
     "posts": []
+  },
+  {
+    "ran_at": "2026-12-02 10:54:17 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 60,
+    "posts_created": 3,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 60
+      },
+      "rss": {
+        "raw": 2491,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 60
+      }
+    },
+    "posts": [
+      {
+        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "file": "_posts/2026-12-02-openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-fi.md",
+        "score": 56,
+        "tags": [
+          "openai",
+          "anthropic",
+          "agentic"
+        ]
+      },
+      {
+        "title": "Meta is launching a new app to help you find local events",
+        "file": "_posts/2026-12-02-meta-is-launching-a-new-app-to-help-you-find-local-events.md",
+        "score": 55,
+        "tags": [
+          "meta"
+        ]
+      },
+      {
+        "title": "Jensen Huang’s congressional gauntlet is just getting started",
+        "file": "_posts/2026-12-02-jensen-huangs-congressional-gauntlet-is-just-getting-started.md",
+        "score": 51,
+        "tags": [
+          "nvidia",
+          "regulation"
+        ]
+      }
+    ]
   }
 ]
