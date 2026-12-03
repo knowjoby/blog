@@ -1,27 +1,5 @@
 [
   {
-    "ran_at": "2026-11-19 14:47:45 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 26,
-    "posts_created": 0,
-    "queued": 26,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 26
-      },
-      "rss": {
-        "raw": 2461,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 26
-      }
-    },
-    "posts": []
-  },
-  {
     "ran_at": "2026-11-19 22:33:18 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 6,
@@ -1177,5 +1155,55 @@
       }
     },
     "posts": []
+  },
+  {
+    "ran_at": "2026-12-03 15:19:47 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 21,
+    "posts_created": 3,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 21
+      },
+      "rss": {
+        "raw": 2501,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 21
+      }
+    },
+    "posts": [
+      {
+        "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+        "file": "_posts/2026-12-03-google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlab.md",
+        "score": 56,
+        "tags": [
+          "openai",
+          "google",
+          "reasoning"
+        ]
+      },
+      {
+        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "file": "_posts/2026-12-03-google-says-its-new-gemini-4-voice-model-is-faster-and-can-speak-befor.md",
+        "score": 55,
+        "tags": [
+          "google"
+        ]
+      },
+      {
+        "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+        "file": "_posts/2026-12-03-jensen-huangs-11-hour-crash-course-on-how-to-lose-friends-and-alienate.md",
+        "score": 51,
+        "tags": [
+          "nvidia",
+          "regulation"
+        ]
+      }
+    ]
   }
 ]
