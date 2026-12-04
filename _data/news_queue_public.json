@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-04T08:28:41.297027+00:00",
-  "pending_count": 1437,
+  "updated_at_utc": "2026-12-04T16:39:19.224420+00:00",
+  "pending_count": 1472,
   "pending": [
     {
       "title": "9 big moments from Jensen Huang’s hearing",
@@ -36,6 +36,17 @@
       "topics": []
     },
     {
+      "title": "Jensen Huang’s testimony does not compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "score": 43,
+      "fetched_at": "2026-12-04",
+      "source": "The Verge",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
       "title": "Silicon Valley, is this your king?",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "score": 43,
@@ -45,6 +56,20 @@
         "nvidia"
       ],
       "topics": []
+    },
+    {
+      "title": "Running Codex safely at OpenAI",
+      "url": "https://openai.com/index/running-codex-safely",
+      "score": 40,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic",
+        "coding"
+      ]
     },
     {
       "title": "MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come",
@@ -58,6 +83,18 @@
       "topics": [
         "coding"
       ]
+    },
+    {
+      "title": "From Hugging Face to Amazon SageMaker Studio in one click",
+      "url": "https://huggingface.co/blog/amazon/one-click-to-sagemaker-studio",
+      "score": 34,
+      "fetched_at": "2026-12-04",
+      "source": "Hugging Face",
+      "companies": [
+        "amazon",
+        "huggingface"
+      ],
+      "topics": []
     },
     {
       "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
@@ -96,11 +133,109 @@
       ]
     },
     {
+      "title": "Powering product discovery in ChatGPT",
+      "url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
+      "score": 32,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
+      "url": "https://openai.com/index/patch-the-planet",
+      "score": 32,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "open_source"
+      ]
+    },
+    {
       "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
       "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
       "score": 30,
       "fetched_at": "2026-12-04",
       "source": "TechCrunch",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Update on the OpenAI Foundation",
+      "url": "https://openai.com/index/update-on-the-openai-foundation",
+      "score": 30,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI acquires Orchestra Bio",
+      "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
+      "score": 30,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Advancing coding in low‑resource programming languages",
+      "url": "https://openai.com/index/low-resource-programming-languages",
+      "score": 29,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "Research acceleration: The jagged frontier",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "score": 26,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "How Balyasny Asset Management built an AI research engine",
+      "url": "https://openai.com/index/balyasny-asset-management",
+      "score": 26,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Uncrustables Is the Nvidia of Snacks",
+      "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+      "score": 24,
+      "fetched_at": "2026-12-04",
+      "source": "Wired",
       "companies": [
         "nvidia"
       ],
@@ -162,6 +297,72 @@
       "topics": []
     },
     {
+      "title": "Helping developers build safer AI experiences for teens",
+      "url": "https://openai.com/index/teen-safety-policies-gpt-oss-safeguard",
+      "score": 24,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+      "url": "https://openai.com/index/openai-to-acquire-pierre",
+      "score": 24,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building advertising for the way people use AI",
+      "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+      "score": 24,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+      "score": 24,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Daybreak: Tools for securing every organization in the world",
+      "url": "https://openai.com/index/daybreak-securing-the-world",
+      "score": 24,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building AI infrastructure with the Effingham County community",
+      "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community",
+      "score": 24,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit",
       "score": 24,
@@ -195,6 +396,17 @@
       "topics": []
     },
     {
+      "title": "Jensen Huang’s Testimony Was an Embarrassment",
+      "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "Wired",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
       "title": "Jensen Huang’s Story Keeps Changing",
       "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
       "score": 18,
@@ -202,6 +414,17 @@
       "source": "Wired",
       "companies": [
         "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "MIT Tech Review",
+      "companies": [
+        "anthropic"
       ],
       "topics": []
     },
@@ -228,6 +451,127 @@
       "topics": []
     },
     {
+      "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
+      "url": "https://openai.com/index/ted-taylor-restaurant",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Simplex rethinks software development with Codex",
+      "url": "https://openai.com/index/simplex",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Managing frontier AI risk: From training to deployment",
+      "url": "https://openai.com/index/managing-frontier-ai-risk",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How news organizations are using AI to advance their vital missions",
+      "url": "https://openai.com/index/how-news-organizations-are-using-ai",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How ChatGPT learns about the world while protecting privacy",
+      "url": "https://openai.com/index/how-chatgpt-protects-privacy",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Our approach to EU text provenance rules",
+      "url": "https://openai.com/index/eu-text-provenance",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "amazon"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Advancing youth safety and wellbeing in EMEA",
+      "url": "https://openai.com/index/advancing-youth-safety-in-emea",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Advancing the next era of national science",
+      "url": "https://openai.com/index/advancing-the-next-era-of-national-science",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "score": 18,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
       "title": "3 Gemini holiday trends — and prompts to try",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "score": 18,
@@ -239,6 +583,17 @@
       "topics": []
     },
     {
+      "title": "GPT-6 Astra: A new generation of intelligence",
+      "url": "https://openai.com/index/gpt-6-astra",
+      "score": 14,
+      "fetched_at": "2026-12-04",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "score": 11,
@@ -248,6 +603,50 @@
       "topics": [
         "coding"
       ]
+    },
+    {
+      "title": "Run AI workloads on any cloud, store on Hugging Face: zero-egress storage with SkyPilot",
+      "url": "https://huggingface.co/blog/skypilot-hf-storage",
+      "score": 10,
+      "fetched_at": "2026-12-04",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Hugging Face Models on Foundry Managed Compute",
+      "url": "https://huggingface.co/blog/microsoft/foundry-managed-compute",
+      "score": 10,
+      "fetched_at": "2026-12-04",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+      "url": "https://huggingface.co/blog/hf-torchtpu",
+      "score": 10,
+      "fetched_at": "2026-12-04",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
+    },
+    {
+      "title": "PP-OCRv6 on Hugging Face: 50-Language OCR from 1.5M to 34.5M Parameters",
+      "url": "https://huggingface.co/blog/PaddlePaddle/pp-ocrv6",
+      "score": 10,
+      "fetched_at": "2026-12-04",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
     },
     {
       "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",

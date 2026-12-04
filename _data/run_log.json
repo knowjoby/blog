@@ -1,47 +1,5 @@
 [
   {
-    "ran_at": "2026-11-20 06:36:50 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 12,
-    "posts_created": 2,
-    "queued": 0,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 12
-      },
-      "rss": {
-        "raw": 2466,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 12
-      }
-    },
-    "posts": [
-      {
-        "title": "Apple may be developing its own AI agent that runs your Mac",
-        "file": "_posts/2026-11-20-apple-may-be-developing-its-own-ai-agent-that-runs-your-mac.md",
-        "score": 62,
-        "tags": [
-          "openai",
-          "anthropic",
-          "meta",
-          "agentic"
-        ]
-      },
-      {
-        "title": "Meta now sells 3D movies on Quest VR headsets",
-        "file": "_posts/2026-11-20-meta-now-sells-3d-movies-on-quest-vr-headsets.md",
-        "score": 55,
-        "tags": [
-          "meta"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-11-20 14:29:59 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 41,
@@ -1212,6 +1170,28 @@
         "feeds_ok": 9,
         "feeds_failed": 1,
         "candidates": 22
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-04 22:09:19 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 35,
+    "posts_created": 0,
+    "queued": 35,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 35
+      },
+      "rss": {
+        "raw": 2508,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 35
       }
     },
     "posts": []
