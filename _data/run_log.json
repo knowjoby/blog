@@ -1,38 +1,5 @@
 [
   {
-    "ran_at": "2026-11-20 22:12:34 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 7,
-    "posts_created": 1,
-    "queued": 6,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 7
-      },
-      "rss": {
-        "raw": 2467,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 7
-      }
-    },
-    "posts": [
-      {
-        "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-        "file": "_posts/2026-11-20-signal-is-blocking-gemini-and-siri-ai-from-reading-your-screen.md",
-        "score": 69,
-        "tags": [
-          "google",
-          "apple",
-          "agentic"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-11-20 23:13:40 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
@@ -1192,6 +1159,28 @@
         "feeds_ok": 9,
         "feeds_failed": 1,
         "candidates": 0
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-05 05:33:24 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 5,
+    "posts_created": 0,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 5
+      },
+      "rss": {
+        "raw": 2509,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 5
       }
     },
     "posts": []
