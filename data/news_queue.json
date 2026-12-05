@@ -235,6 +235,20 @@
       "topic": ""
     },
     {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "score": 48,
+      "fetched_at": "2026-12-05",
+      "source": "OpenAI",
+      "companies": [
+        "openai",
+        "anthropic"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "Amazon is reportedly in talks to end Muse AI shopping block",
       "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
       "score": 47,
@@ -4545,6 +4559,21 @@
       ],
       "company": "openai",
       "topic": "regulation"
+    },
+    {
+      "title": "One confidently wrong answer can drive employees away from AI. Here\u2019s how a VC firm built its Claude integration around that risk",
+      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
+      "score": 26,
+      "fetched_at": "2026-12-05",
+      "source": "VentureBeat",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": [
+        "agentic"
+      ],
+      "company": "anthropic",
+      "topic": "agentic"
     },
     {
       "title": "Partnering with Hacktron to find vulnerabilities in OpenAI\u2019s systems",
@@ -25009,6 +25038,30 @@
         "anthropic"
       ],
       "topics": []
+    },
+    {
+      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "score": 79,
+      "file": "_posts/2026-12-05-openai-and-anthropic-found-weaknesses-in-internet-cryptography.md",
+      "posted_at": "2026-12-05",
+      "companies": [
+        "openai",
+        "anthropic"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "score": 54,
+      "file": "_posts/2026-12-05-openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-a.md",
+      "posted_at": "2026-12-05",
+      "companies": [
+        "openai",
+        "anthropic"
+      ],
+      "topics": []
     }
   ],
   "daily_usage": [
@@ -26653,8 +26706,8 @@
     },
     {
       "date": "2026-12-05",
-      "posts": 0,
-      "items_processed": 10036,
+      "posts": 2,
+      "items_processed": 12546,
       "estimated_tokens": 0
     }
   ]

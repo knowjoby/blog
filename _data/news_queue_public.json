@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-05T17:25:17.051627+00:00",
-  "pending_count": 1464,
+  "updated_at_utc": "2026-12-05T23:24:38.044583+00:00",
+  "pending_count": 1466,
   "pending": [
     {
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -22,6 +22,18 @@
       "companies": [
         "openai",
         "google"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "score": 48,
+      "fetched_at": "2026-12-05",
+      "source": "OpenAI",
+      "companies": [
+        "openai",
+        "anthropic"
       ],
       "topics": []
     },
@@ -120,6 +132,19 @@
       "companies": [],
       "topics": [
         "ai"
+      ]
+    },
+    {
+      "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
+      "score": 26,
+      "fetched_at": "2026-12-05",
+      "source": "VentureBeat",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": [
+        "agentic"
       ]
     },
     {
