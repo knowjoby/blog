@@ -1,27 +1,5 @@
 [
   {
-    "ran_at": "2026-11-22 02:29:55 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 5,
-    "posts_created": 0,
-    "queued": 5,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 5
-      },
-      "rss": {
-        "raw": 2471,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 5
-      }
-    },
-    "posts": []
-  },
-  {
     "ran_at": "2026-11-22 06:39:14 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 1,
@@ -1200,6 +1178,28 @@
         "feeds_ok": 9,
         "feeds_failed": 1,
         "candidates": 0
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-06 19:20:53 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 44,
+    "posts_created": 0,
+    "queued": 44,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 44
+      },
+      "rss": {
+        "raw": 2510,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 44
       }
     },
     "posts": []
