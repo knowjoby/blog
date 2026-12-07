@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-07T14:01:49.253194+00:00",
-  "pending_count": 1462,
+  "updated_at_utc": "2026-12-07T21:25:46.815453+00:00",
+  "pending_count": 1466,
   "pending": [
     {
       "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
@@ -78,6 +78,32 @@
       "topics": [
         "coding"
       ]
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "score": 42,
+      "fetched_at": "2026-12-07",
+      "source": "TechCrunch",
+      "companies": [
+        "nvidia",
+        "deepseek"
+      ],
+      "topics": [
+        "china"
+      ]
+    },
+    {
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "score": 42,
+      "fetched_at": "2026-12-07",
+      "source": "TechCrunch",
+      "companies": [
+        "openai",
+        "nvidia"
+      ],
+      "topics": []
     },
     {
       "title": "Procgen and MineRL Competitions",
@@ -778,6 +804,19 @@
       ],
       "topics": [
         "robotics"
+      ]
+    },
+    {
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "score": 30,
+      "fetched_at": "2026-12-07",
+      "source": "TechCrunch",
+      "companies": [
+        "cohere"
+      ],
+      "topics": [
+        "open_source"
       ]
     },
     {
@@ -1919,6 +1958,17 @@
       "score": 24,
       "fetched_at": "2026-12-07",
       "source": "MIT Tech Review",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "score": 24,
+      "fetched_at": "2026-12-07",
+      "source": "TechCrunch",
       "companies": [
         "openai"
       ],

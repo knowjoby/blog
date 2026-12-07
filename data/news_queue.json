@@ -540,6 +540,36 @@
       "topic": ""
     },
     {
+      "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "score": 42,
+      "fetched_at": "2026-12-07",
+      "source": "TechCrunch",
+      "companies": [
+        "nvidia",
+        "deepseek"
+      ],
+      "topics": [
+        "china"
+      ],
+      "company": "nvidia",
+      "topic": "china"
+    },
+    {
+      "title": "Bezos\u2019 Blue Origin raises $10B from a who\u2019s who of Silicon Valley and Wall Street",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "score": 42,
+      "fetched_at": "2026-12-07",
+      "source": "TechCrunch",
+      "companies": [
+        "openai",
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents",
       "url": "https://huggingface.co/blog/nvidia/nemotron-3-nano-omni-multimodal-intelligence",
       "score": 41,
@@ -3350,6 +3380,21 @@
       "topics": [],
       "company": "nvidia",
       "topic": ""
+    },
+    {
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "score": 30,
+      "fetched_at": "2026-12-07",
+      "source": "TechCrunch",
+      "companies": [
+        "cohere"
+      ],
+      "topics": [
+        "open_source"
+      ],
+      "company": "cohere",
+      "topic": "open_source"
     },
     {
       "title": "CodeRabbit scales agentic software development and ships 20x more",
@@ -9783,6 +9828,19 @@
       ],
       "topics": [],
       "company": "nvidia",
+      "topic": ""
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "score": 24,
+      "fetched_at": "2026-12-07",
+      "source": "TechCrunch",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
       "topic": ""
     },
     {
@@ -25005,6 +25063,18 @@
         "anthropic"
       ],
       "topics": []
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "score": 79,
+      "file": "_posts/2026-12-07-nvidia-microsoft-and-openai-team-up-to-connect-ai-agents.md",
+      "posted_at": "2026-12-07",
+      "companies": [
+        "openai",
+        "nvidia"
+      ],
+      "topics": []
     }
   ],
   "daily_usage": [
@@ -26661,8 +26731,8 @@
     },
     {
       "date": "2026-12-07",
-      "posts": 0,
-      "items_processed": 5020,
+      "posts": 1,
+      "items_processed": 7531,
       "estimated_tokens": 0
     }
   ]
