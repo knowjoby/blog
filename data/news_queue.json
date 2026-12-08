@@ -111,6 +111,19 @@
       "topic": ""
     },
     {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "score": 49,
+      "fetched_at": "2026-12-08",
+      "source": "The Verge",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
+      "topic": ""
+    },
+    {
       "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
       "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "score": 48,
@@ -1471,6 +1484,19 @@
       ],
       "company": "",
       "topic": "robotics"
+    },
+    {
+      "title": "Canva\u2019s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "score": 33,
+      "fetched_at": "2026-12-08",
+      "source": "The Verge",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ],
+      "company": "",
+      "topic": "agentic"
     },
     {
       "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
@@ -3368,6 +3394,32 @@
       ],
       "topics": [],
       "company": "nvidia",
+      "topic": ""
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "score": 30,
+      "fetched_at": "2026-12-08",
+      "source": "TechCrunch",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": [],
+      "company": "anthropic",
+      "topic": ""
+    },
+    {
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "score": 30,
+      "fetched_at": "2026-12-08",
+      "source": "Ars Technica",
+      "companies": [
+        "google"
+      ],
+      "topics": [],
+      "company": "google",
       "topic": ""
     },
     {
@@ -9714,6 +9766,58 @@
       "topic": ""
     },
     {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "score": 24,
+      "fetched_at": "2026-12-08",
+      "source": "TechCrunch",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
+      "topic": ""
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "score": 24,
+      "fetched_at": "2026-12-08",
+      "source": "TechCrunch",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
+      "topic": ""
+    },
+    {
+      "title": "Google Wants AI Art to Grow Up\u2014and Hired an Ex-Apple Designer to Lead the Effort",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "score": 24,
+      "fetched_at": "2026-12-08",
+      "source": "Wired",
+      "companies": [
+        "google"
+      ],
+      "topics": [],
+      "company": "google",
+      "topic": ""
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "score": 24,
+      "fetched_at": "2026-12-08",
+      "source": "Google AI",
+      "companies": [
+        "google"
+      ],
+      "topics": [],
+      "company": "google",
+      "topic": ""
+    },
+    {
       "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
       "url": "https://huggingface.co/blog/webgpu-kernels",
       "score": 22,
@@ -15491,6 +15595,19 @@
       "topic": ""
     },
     {
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "score": 18,
+      "fetched_at": "2026-12-08",
+      "source": "Ars Technica",
+      "companies": [
+        "xai"
+      ],
+      "topics": [],
+      "company": "xai",
+      "topic": ""
+    },
+    {
       "title": "Frontier AI regulation: Managing emerging risks to public safety",
       "url": "https://openai.com/index/frontier-ai-regulation",
       "score": 17,
@@ -15974,6 +16091,19 @@
       "topic": ""
     },
     {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "score": 16,
+      "fetched_at": "2026-12-08",
+      "source": "OpenAI",
+      "companies": [
+        "perplexity"
+      ],
+      "topics": [],
+      "company": "perplexity",
+      "topic": ""
+    },
+    {
       "title": "AWS's Strands Decider v2 targets the agent decisions that hinge on a single detail",
       "url": "https://venturebeat.com/data/awss-strands-decider-v2-targets-the-agent-decisions-that-hinge-on-a-single-detail",
       "score": 14,
@@ -16314,6 +16444,19 @@
     {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
       "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "score": 14,
+      "fetched_at": "2026-12-08",
+      "source": "TechCrunch",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ],
+      "company": "",
+      "topic": "agentic"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
       "score": 14,
       "fetched_at": "2026-12-08",
       "source": "TechCrunch",
@@ -17025,6 +17168,19 @@
       ],
       "company": "",
       "topic": "coding"
+    },
+    {
+      "title": "How to build and maintain an agentic evaluation",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "score": 11,
+      "fetched_at": "2026-12-08",
+      "source": "Hugging Face",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ],
+      "company": "",
+      "topic": "agentic"
     },
     {
       "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
@@ -24919,6 +25075,31 @@
         "perplexity"
       ],
       "topics": []
+    },
+    {
+      "title": "A data center trade group set new standards for companies",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "score": 67,
+      "file": "_posts/2026-12-08-a-data-center-trade-group-set-new-standards-for-companies.md",
+      "posted_at": "2026-12-08",
+      "companies": [
+        "anthropic",
+        "meta"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "score": 63,
+      "file": "_posts/2026-12-08-googles-nano-banana-3-ai-image-generator-can-match-your-custom-style.md",
+      "posted_at": "2026-12-08",
+      "companies": [
+        "google"
+      ],
+      "topics": [
+        "multimodal"
+      ]
     }
   ],
   "daily_usage": [
@@ -26581,8 +26762,8 @@
     },
     {
       "date": "2026-12-08",
-      "posts": 1,
-      "items_processed": 4094,
+      "posts": 3,
+      "items_processed": 6608,
       "estimated_tokens": 0
     }
   ]
