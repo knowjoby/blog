@@ -1,27 +1,5 @@
 [
   {
-    "ran_at": "2026-11-24 05:44:45 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 12,
-    "posts_created": 0,
-    "queued": 0,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 12
-      },
-      "rss": {
-        "raw": 2476,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 12
-      }
-    },
-    "posts": []
-  },
-  {
     "ran_at": "2026-11-24 15:48:39 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 50,
@@ -1229,6 +1207,48 @@
         "score": 63,
         "tags": [
           "google",
+          "multimodal"
+        ]
+      }
+    ]
+  },
+  {
+    "ran_at": "2026-12-09 06:54:51 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 9,
+    "posts_created": 2,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 9
+      },
+      "rss": {
+        "raw": 2515,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 9
+      }
+    },
+    "posts": [
+      {
+        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "file": "_posts/2026-12-09-anthropic-blocks-claude-from-cybersecurity-research-that-could-crack-e.md",
+        "score": 55,
+        "tags": [
+          "anthropic"
+        ]
+      },
+      {
+        "title": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per-task costs in half",
+        "file": "_posts/2026-12-09-meta-launches-updated-small-proprietary-model-muse-ember-11-cutting-pe.md",
+        "score": 54,
+        "tags": [
+          "meta",
+          "agentic",
+          "coding",
           "multimodal"
         ]
       }
