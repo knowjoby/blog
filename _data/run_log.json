@@ -1,27 +1,5 @@
 [
   {
-    "ran_at": "2026-11-25 09:31:12 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 8,
-    "posts_created": 0,
-    "queued": 0,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 8
-      },
-      "rss": {
-        "raw": 2481,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 8
-      }
-    },
-    "posts": []
-  },
-  {
     "ran_at": "2026-11-25 20:19:54 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 38,
@@ -1273,6 +1251,37 @@
           "anthropic",
           "google",
           "coding"
+        ]
+      }
+    ]
+  },
+  {
+    "ran_at": "2026-12-11 01:33:08 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 43,
+    "posts_created": 1,
+    "queued": 42,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 43
+      },
+      "rss": {
+        "raw": 2525,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 43
+      }
+    },
+    "posts": [
+      {
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "file": "_posts/2026-12-10-googles-new-gemini-transcription-models-are-built-right-into-the-app.md",
+        "score": 55,
+        "tags": [
+          "google"
         ]
       }
     ]
