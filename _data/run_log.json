@@ -1,37 +1,5 @@
 [
   {
-    "ran_at": "2026-12-03 19:12:46 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 36,
-    "posts_created": 1,
-    "queued": 35,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 36
-      },
-      "rss": {
-        "raw": 2501,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 36
-      }
-    },
-    "posts": [
-      {
-        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-        "file": "_posts/2026-12-03-anthropic-openai-and-others-push-for-urgent-upgrade-to-advanced-encryp.md",
-        "score": 73,
-        "tags": [
-          "openai",
-          "anthropic"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-04 13:58:41 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 22,
@@ -1220,6 +1188,28 @@
   },
   {
     "ran_at": "2026-12-12 04:05:26 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 0,
+    "posts_created": 0,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 0
+      },
+      "rss": {
+        "raw": 2531,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 0
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-12 04:41:46 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
     "posts_created": 0,
