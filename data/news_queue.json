@@ -19425,6 +19425,19 @@
       "topics": [],
       "company": "huggingface",
       "topic": ""
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "score": 10,
+      "fetched_at": "2026-12-11",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": [],
+      "company": "huggingface",
+      "topic": ""
     }
   ],
   "posted": [
@@ -26868,7 +26881,7 @@
     {
       "date": "2026-12-11",
       "posts": 2,
-      "items_processed": 7581,
+      "items_processed": 10109,
       "estimated_tokens": 0
     }
   ]

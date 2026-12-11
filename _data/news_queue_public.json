@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-11T11:12:00.774983+00:00",
-  "pending_count": 1465,
+  "updated_at_utc": "2026-12-11T11:36:35.077890+00:00",
+  "pending_count": 1466,
   "pending": [
     {
       "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
@@ -355,6 +355,17 @@
       "topics": [
         "multimodal"
       ]
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "score": 10,
+      "fetched_at": "2026-12-11",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
     },
     {
       "title": "Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets",
