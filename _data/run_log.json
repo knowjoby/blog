@@ -1,55 +1,5 @@
 [
   {
-    "ran_at": "2026-12-02 10:54:17 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 60,
-    "posts_created": 3,
-    "queued": 0,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 60
-      },
-      "rss": {
-        "raw": 2491,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 60
-      }
-    },
-    "posts": [
-      {
-        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-        "file": "_posts/2026-12-02-openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-fi.md",
-        "score": 56,
-        "tags": [
-          "openai",
-          "anthropic",
-          "agentic"
-        ]
-      },
-      {
-        "title": "Meta is launching a new app to help you find local events",
-        "file": "_posts/2026-12-02-meta-is-launching-a-new-app-to-help-you-find-local-events.md",
-        "score": 55,
-        "tags": [
-          "meta"
-        ]
-      },
-      {
-        "title": "Jensen Huang’s congressional gauntlet is just getting started",
-        "file": "_posts/2026-12-02-jensen-huangs-congressional-gauntlet-is-just-getting-started.md",
-        "score": 51,
-        "tags": [
-          "nvidia",
-          "regulation"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-02 16:37:57 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 28,
@@ -1292,6 +1242,28 @@
         "feeds_ok": 9,
         "feeds_failed": 1,
         "candidates": 1
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-12 03:05:27 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 0,
+    "posts_created": 0,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 0
+      },
+      "rss": {
+        "raw": 2531,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 0
       }
     },
     "posts": []
