@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-11T18:39:45.060903+00:00",
-  "pending_count": 1474,
+  "updated_at_utc": "2026-12-11T19:10:25.398874+00:00",
+  "pending_count": 1475,
   "pending": [
     {
       "title": "Meta’s Muse Charm is a little too cute",
@@ -10,6 +10,17 @@
       "source": "The Verge",
       "companies": [
         "meta"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "score": 49,
+      "fetched_at": "2026-12-11",
+      "source": "The Verge",
+      "companies": [
+        "openai"
       ],
       "topics": []
     },
