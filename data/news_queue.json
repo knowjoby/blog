@@ -1572,6 +1572,19 @@
       "topic": "agentic"
     },
     {
+      "title": "Matic is making a robot with arms",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "score": 33,
+      "fetched_at": "2026-12-11",
+      "source": "The Verge",
+      "companies": [],
+      "topics": [
+        "robotics"
+      ],
+      "company": "",
+      "topic": "robotics"
+    },
+    {
       "title": "Introducing GPT-Rosalind for life sciences research",
       "url": "https://openai.com/index/introducing-gpt-rosalind",
       "score": 32,
@@ -27027,7 +27040,7 @@
     {
       "date": "2026-12-11",
       "posts": 2,
-      "items_processed": 55637,
+      "items_processed": 58168,
       "estimated_tokens": 0
     }
   ]
