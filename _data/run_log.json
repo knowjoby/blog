@@ -1,27 +1,5 @@
 [
   {
-    "ran_at": "2026-11-25 20:19:54 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 38,
-    "posts_created": 0,
-    "queued": 38,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 38
-      },
-      "rss": {
-        "raw": 2481,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 38
-      }
-    },
-    "posts": []
-  },
-  {
     "ran_at": "2026-11-25 23:55:48 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 2,
@@ -1282,6 +1260,48 @@
         "score": 55,
         "tags": [
           "google"
+        ]
+      }
+    ]
+  },
+  {
+    "ran_at": "2026-12-11 06:36:50 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 11,
+    "posts_created": 2,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 11
+      },
+      "rss": {
+        "raw": 2527,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 11
+      }
+    },
+    "posts": [
+      {
+        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "file": "_posts/2026-12-11-the-homeviews-first-big-update-lets-you-chat-with-ai-assistants-like-c.md",
+        "score": 85,
+        "tags": [
+          "openai",
+          "anthropic",
+          "google"
+        ]
+      },
+      {
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "file": "_posts/2026-12-11-jensen-huang-says-nvidia-will-retain-ownership-of-ai-cloud-systems-to.md",
+        "score": 63,
+        "tags": [
+          "nvidia",
+          "regulation"
         ]
       }
     ]
