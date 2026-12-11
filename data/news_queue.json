@@ -420,6 +420,19 @@
       "topic": ""
     },
     {
+      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders\u2019 passports after uncovering border control flaws",
+      "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+      "score": 43,
+      "fetched_at": "2026-12-11",
+      "source": "The Verge",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "How NVIDIA scales expertise with ChatGPT Work",
       "url": "https://openai.com/index/nvidia/chatgpt-work",
       "score": 42,
@@ -9740,6 +9753,19 @@
       "score": 24,
       "fetched_at": "2026-12-11",
       "source": "MIT Tech Review",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
+      "topic": ""
+    },
+    {
+      "title": "It\u2019s Time for Nvidia to Grow Up\u2014For Better or Worse",
+      "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+      "score": 24,
+      "fetched_at": "2026-12-11",
+      "source": "Wired",
       "companies": [
         "nvidia"
       ],
@@ -26933,7 +26959,7 @@
     {
       "date": "2026-12-11",
       "posts": 2,
-      "items_processed": 35396,
+      "items_processed": 37925,
       "estimated_tokens": 0
     }
   ]

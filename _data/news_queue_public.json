@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-11T16:39:24.004522+00:00",
-  "pending_count": 1470,
+  "updated_at_utc": "2026-12-11T17:11:07.743250+00:00",
+  "pending_count": 1472,
   "pending": [
     {
       "title": "Meta’s Muse Charm is a little too cute",
@@ -10,6 +10,17 @@
       "source": "The Verge",
       "companies": [
         "meta"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+      "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+      "score": 43,
+      "fetched_at": "2026-12-11",
+      "source": "The Verge",
+      "companies": [
+        "openai"
       ],
       "topics": []
     },
@@ -73,6 +84,17 @@
     {
       "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
       "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "score": 24,
+      "fetched_at": "2026-12-11",
+      "source": "Wired",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "It’s Time for Nvidia to Grow Up—For Better or Worse",
+      "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
       "score": 24,
       "fetched_at": "2026-12-11",
       "source": "Wired",
