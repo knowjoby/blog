@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-11T15:37:45.279402+00:00",
-  "pending_count": 1469,
+  "updated_at_utc": "2026-12-11T16:14:05.688967+00:00",
+  "pending_count": 1470,
   "pending": [
     {
       "title": "Meta’s Muse Charm is a little too cute",
@@ -186,6 +186,17 @@
       "score": 18,
       "fetched_at": "2026-12-11",
       "source": "Wired",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "score": 18,
+      "fetched_at": "2026-12-11",
+      "source": "TechCrunch",
       "companies": [
         "nvidia"
       ],
