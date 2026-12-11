@@ -9722,6 +9722,19 @@
       "topic": ""
     },
     {
+      "title": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "score": 24,
+      "fetched_at": "2026-12-11",
+      "source": "MIT Tech Review",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
+      "topic": ""
+    },
+    {
       "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
       "url": "https://huggingface.co/blog/webgpu-kernels",
       "score": 22,
@@ -26894,7 +26907,7 @@
     {
       "date": "2026-12-11",
       "posts": 2,
-      "items_processed": 17693,
+      "items_processed": 20222,
       "estimated_tokens": 0
     }
   ]
