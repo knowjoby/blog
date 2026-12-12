@@ -1,38 +1,5 @@
 [
   {
-    "ran_at": "2026-12-08 20:48:08 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 26,
-    "posts_created": 1,
-    "queued": 25,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 26
-      },
-      "rss": {
-        "raw": 1583,
-        "feeds_total": 10,
-        "feeds_ok": 8,
-        "feeds_failed": 2,
-        "candidates": 26
-      }
-    },
-    "posts": [
-      {
-        "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-        "file": "_posts/2026-12-08-the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-co.md",
-        "score": 52,
-        "tags": [
-          "openai",
-          "xai",
-          "perplexity"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-09 01:31:10 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 14,
@@ -1181,6 +1148,28 @@
   },
   {
     "ran_at": "2026-12-12 12:42:08 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 0,
+    "posts_created": 0,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 0
+      },
+      "rss": {
+        "raw": 2531,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 0
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-12 13:06:50 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
     "posts_created": 0,
