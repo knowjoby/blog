@@ -1,46 +1,5 @@
 [
   {
-    "ran_at": "2026-12-06 04:54:38 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 4,
-    "posts_created": 2,
-    "queued": 2,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 4
-      },
-      "rss": {
-        "raw": 2510,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 4
-      }
-    },
-    "posts": [
-      {
-        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-        "file": "_posts/2026-12-05-openai-and-anthropic-found-weaknesses-in-internet-cryptography.md",
-        "score": 79,
-        "tags": [
-          "openai",
-          "anthropic"
-        ]
-      },
-      {
-        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "file": "_posts/2026-12-05-openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-a.md",
-        "score": 54,
-        "tags": [
-          "openai",
-          "anthropic"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-06 09:42:19 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
@@ -1210,6 +1169,28 @@
   },
   {
     "ran_at": "2026-12-12 08:10:47 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 0,
+    "posts_created": 0,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 0
+      },
+      "rss": {
+        "raw": 2531,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 0
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-12 08:44:39 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
     "posts_created": 0,
