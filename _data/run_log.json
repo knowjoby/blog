@@ -1,38 +1,5 @@
 [
   {
-    "ran_at": "2026-12-10 09:57:01 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 3,
-    "posts_created": 1,
-    "queued": 0,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 3
-      },
-      "rss": {
-        "raw": 2520,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 3
-      }
-    },
-    "posts": [
-      {
-        "title": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
-        "file": "_posts/2026-12-10-gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini.md",
-        "score": 53,
-        "tags": [
-          "anthropic",
-          "google",
-          "coding"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-11 01:33:08 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 43,
@@ -1119,6 +1086,28 @@
   },
   {
     "ran_at": "2026-12-12 14:42:18 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 0,
+    "posts_created": 0,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 0
+      },
+      "rss": {
+        "raw": 2531,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 0
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-12 15:06:24 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
     "posts_created": 0,
