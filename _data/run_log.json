@@ -1,46 +1,5 @@
 [
   {
-    "ran_at": "2026-12-09 01:31:10 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 14,
-    "posts_created": 2,
-    "queued": 12,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 14
-      },
-      "rss": {
-        "raw": 2514,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 14
-      }
-    },
-    "posts": [
-      {
-        "title": "A data center trade group set new standards for companies",
-        "file": "_posts/2026-12-08-a-data-center-trade-group-set-new-standards-for-companies.md",
-        "score": 67,
-        "tags": [
-          "anthropic",
-          "meta"
-        ]
-      },
-      {
-        "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-        "file": "_posts/2026-12-08-googles-nano-banana-3-ai-image-generator-can-match-your-custom-style.md",
-        "score": 63,
-        "tags": [
-          "google",
-          "multimodal"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-09 06:54:51 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 9,
@@ -1170,6 +1129,28 @@
   },
   {
     "ran_at": "2026-12-12 13:06:50 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 0,
+    "posts_created": 0,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 0
+      },
+      "rss": {
+        "raw": 2531,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 0
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-12 13:40:19 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
     "posts_created": 0,
