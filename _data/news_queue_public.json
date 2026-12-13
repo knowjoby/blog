@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-13T17:10:00.967237+00:00",
-  "pending_count": 1472,
+  "updated_at_utc": "2026-12-13T17:35:45.204584+00:00",
+  "pending_count": 1473,
   "pending": [
     {
       "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
@@ -39,6 +39,19 @@
         "openai"
       ],
       "topics": []
+    },
+    {
+      "title": "In an experiment, experts sided with AI 86% of the time — even when its preferences were randomly assigned",
+      "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned",
+      "score": 26,
+      "fetched_at": "2026-12-13",
+      "source": "VentureBeat",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": [
+        "agentic"
+      ]
     },
     {
       "title": "Univé builds an AI-ready workforce",
