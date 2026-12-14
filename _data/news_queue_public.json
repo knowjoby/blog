@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-14T18:40:58.548127+00:00",
-  "pending_count": 1476,
+  "updated_at_utc": "2026-12-14T19:09:59.617122+00:00",
+  "pending_count": 1479,
   "pending": [
     {
       "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
@@ -10,6 +10,17 @@
       "source": "The Verge",
       "companies": [
         "meta"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "score": 49,
+      "fetched_at": "2026-12-14",
+      "source": "The Verge",
+      "companies": [
+        "openai"
       ],
       "topics": []
     },
@@ -50,6 +61,19 @@
       ],
       "topics": [
         "coding"
+      ]
+    },
+    {
+      "title": "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
+      "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+      "score": 30,
+      "fetched_at": "2026-12-14",
+      "source": "VentureBeat",
+      "companies": [
+        "deepseek"
+      ],
+      "topics": [
+        "multimodal"
       ]
     },
     {
@@ -237,6 +261,17 @@
     {
       "title": "Advancing youth safety and opportunity through global leadership",
       "url": "https://openai.com/index/advancing-youth-safety-and-opportunity-through-global-leadership",
+      "score": 18,
+      "fetched_at": "2026-12-14",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Sales workflows with ChatGPT",
+      "url": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
       "score": 18,
       "fetched_at": "2026-12-14",
       "source": "OpenAI",
