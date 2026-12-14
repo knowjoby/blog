@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-14T19:09:59.617122+00:00",
-  "pending_count": 1479,
+  "updated_at_utc": "2026-12-14T19:36:38.202242+00:00",
+  "pending_count": 1481,
   "pending": [
     {
       "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
@@ -116,6 +116,17 @@
       ]
     },
     {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "score": 24,
+      "fetched_at": "2026-12-14",
+      "source": "TechCrunch",
+      "companies": [
+        "apple"
+      ],
+      "topics": []
+    },
+    {
       "title": "Travelers deploys AI-powered claims countrywide with OpenAI",
       "url": "https://openai.com/index/travelers",
       "score": 24,
@@ -173,6 +184,17 @@
     {
       "title": "Ten advances in mathematics and theoretical computer science",
       "url": "https://openai.com/index/ten-advances-in-mathematics",
+      "score": 18,
+      "fetched_at": "2026-12-14",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
       "score": 18,
       "fetched_at": "2026-12-14",
       "source": "OpenAI",
