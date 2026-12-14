@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-14T19:36:38.202242+00:00",
-  "pending_count": 1481,
+  "updated_at_utc": "2026-12-14T20:12:01.590254+00:00",
+  "pending_count": 1483,
   "pending": [
     {
       "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
@@ -35,6 +35,19 @@
       ],
       "topics": [
         "multimodal"
+      ]
+    },
+    {
+      "title": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+      "score": 32,
+      "fetched_at": "2026-12-14",
+      "source": "VentureBeat",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
       ]
     },
     {
@@ -114,6 +127,17 @@
       "topics": [
         "agentic"
       ]
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "score": 24,
+      "fetched_at": "2026-12-14",
+      "source": "TechCrunch",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
     },
     {
       "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",

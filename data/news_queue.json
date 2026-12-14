@@ -2187,6 +2187,21 @@
       "topic": "agentic"
     },
     {
+      "title": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+      "score": 32,
+      "fetched_at": "2026-12-14",
+      "source": "VentureBeat",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ],
+      "company": "openai",
+      "topic": "agentic"
+    },
+    {
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "score": 31,
@@ -9861,6 +9876,19 @@
       ],
       "topics": [],
       "company": "apple",
+      "topic": ""
+    },
+    {
+      "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "score": 24,
+      "fetched_at": "2026-12-14",
+      "source": "TechCrunch",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
       "topic": ""
     },
     {
@@ -27131,7 +27159,7 @@
     {
       "date": "2026-12-14",
       "posts": 2,
-      "items_processed": 98718,
+      "items_processed": 101252,
       "estimated_tokens": 0
     }
   ]
