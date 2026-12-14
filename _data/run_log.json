@@ -1,27 +1,5 @@
 [
   {
-    "ran_at": "2026-12-13 21:05:47 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 0,
-    "posts_created": 0,
-    "queued": 0,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 0
-      },
-      "rss": {
-        "raw": 2531,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 0
-      }
-    },
-    "posts": []
-  },
-  {
     "ran_at": "2026-12-13 21:42:10 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
@@ -1098,5 +1076,38 @@
       }
     },
     "posts": []
+  },
+  {
+    "ran_at": "2026-12-14 22:41:24 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 3,
+    "posts_created": 1,
+    "queued": 2,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 3
+      },
+      "rss": {
+        "raw": 2531,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 3
+      }
+    },
+    "posts": [
+      {
+        "title": "Gemini AI is getting a Muse-like agentic makeover",
+        "file": "_posts/2026-12-14-gemini-ai-is-getting-a-muse-like-agentic-makeover.md",
+        "score": 72,
+        "tags": [
+          "google",
+          "meta",
+          "agentic"
+        ]
+      }
+    ]
   }
 ]

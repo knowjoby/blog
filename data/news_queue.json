@@ -2159,6 +2159,21 @@
       "topic": "coding"
     },
     {
+      "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "score": 32,
+      "fetched_at": "2026-12-14",
+      "source": "TechCrunch",
+      "companies": [
+        "google"
+      ],
+      "topics": [
+        "agentic"
+      ],
+      "company": "google",
+      "topic": "agentic"
+    },
+    {
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "score": 31,
@@ -4563,6 +4578,21 @@
       ],
       "company": "openai",
       "topic": "reasoning"
+    },
+    {
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "score": 26,
+      "fetched_at": "2026-12-14",
+      "source": "Ars Technica",
+      "companies": [
+        "google"
+      ],
+      "topics": [
+        "agentic"
+      ],
+      "company": "google",
+      "topic": "agentic"
     },
     {
       "title": "Path to Astra: critical capabilities and frontier safeguards",
@@ -25310,6 +25340,20 @@
       "topics": [
         "regulation"
       ]
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "score": 72,
+      "file": "_posts/2026-12-14-gemini-ai-is-getting-a-muse-like-agentic-makeover.md",
+      "posted_at": "2026-12-14",
+      "companies": [
+        "google",
+        "meta"
+      ],
+      "topics": [
+        "agentic"
+      ]
     }
   ],
   "daily_usage": [
@@ -27008,8 +27052,8 @@
     },
     {
       "date": "2026-12-14",
-      "posts": 0,
-      "items_processed": 83523,
+      "posts": 1,
+      "items_processed": 86054,
       "estimated_tokens": 0
     }
   ]
