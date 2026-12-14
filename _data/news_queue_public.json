@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-14T22:36:30.925093+00:00",
-  "pending_count": 1484,
+  "updated_at_utc": "2026-12-14T23:11:07.637102+00:00",
+  "pending_count": 1485,
   "pending": [
     {
       "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
@@ -220,6 +220,17 @@
     {
       "title": "Ten advances in mathematics and theoretical computer science",
       "url": "https://openai.com/index/ten-advances-in-mathematics",
+      "score": 18,
+      "fetched_at": "2026-12-14",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
       "score": 18,
       "fetched_at": "2026-12-14",
       "source": "OpenAI",
