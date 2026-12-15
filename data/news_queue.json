@@ -2171,6 +2171,19 @@
       "topic": "ai"
     },
     {
+      "title": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "score": 31,
+      "fetched_at": "2026-12-15",
+      "source": "The Verge",
+      "companies": [],
+      "topics": [
+        "ai"
+      ],
+      "company": "",
+      "topic": "ai"
+    },
+    {
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "score": 30,
@@ -25408,6 +25421,19 @@
       "topics": [
         "coding"
       ]
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "score": 57,
+      "file": "_posts/2026-12-15-muse-ai-now-has-a-windows-app.md",
+      "posted_at": "2026-12-15",
+      "companies": [
+        "meta"
+      ],
+      "topics": [
+        "agentic"
+      ]
     }
   ],
   "daily_usage": [
@@ -27112,8 +27138,8 @@
     },
     {
       "date": "2026-12-15",
-      "posts": 1,
-      "items_processed": 96468,
+      "posts": 2,
+      "items_processed": 99012,
       "estimated_tokens": 0
     }
   ]
