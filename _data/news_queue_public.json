@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-15T19:36:55.862026+00:00",
-  "pending_count": 1479,
+  "updated_at_utc": "2026-12-15T20:11:44.301587+00:00",
+  "pending_count": 1481,
   "pending": [
     {
       "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
@@ -34,6 +34,17 @@
       "topics": [
         "ai"
       ]
+    },
+    {
+      "title": "Google unveils Lyria 4 the 'Nano Banana' of music — and it's available for enterprise use",
+      "url": "https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use",
+      "score": 30,
+      "fetched_at": "2026-12-15",
+      "source": "VentureBeat",
+      "companies": [
+        "google"
+      ],
+      "topics": []
     },
     {
       "title": "OpenAI public policy agenda",
@@ -389,6 +400,17 @@
         "google"
       ],
       "topics": []
+    },
+    {
+      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+      "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+      "score": 14,
+      "fetched_at": "2026-12-15",
+      "source": "Wired",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ]
     },
     {
       "title": "Introducing new capabilities to GPT-Rosalind",
