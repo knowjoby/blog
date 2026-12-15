@@ -3401,6 +3401,19 @@
       "topic": ""
     },
     {
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "score": 30,
+      "fetched_at": "2026-12-15",
+      "source": "Ars Technica",
+      "companies": [
+        "google"
+      ],
+      "topics": [],
+      "company": "google",
+      "topic": ""
+    },
+    {
       "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
       "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
       "score": 29,
@@ -4566,6 +4579,21 @@
       ],
       "company": "openai",
       "topic": "regulation"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "score": 26,
+      "fetched_at": "2026-12-15",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
+      ],
+      "company": "openai",
+      "topic": "coding"
     },
     {
       "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
@@ -9754,6 +9782,19 @@
       ],
       "topics": [],
       "company": "openai",
+      "topic": ""
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "score": 24,
+      "fetched_at": "2026-12-15",
+      "source": "Hugging Face",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
       "topic": ""
     },
     {
@@ -27059,7 +27100,7 @@
     {
       "date": "2026-12-15",
       "posts": 1,
-      "items_processed": 91380,
+      "items_processed": 93924,
       "estimated_tokens": 0
     }
   ]

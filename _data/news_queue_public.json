@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-15T17:36:45.517558+00:00",
-  "pending_count": 1474,
+  "updated_at_utc": "2026-12-15T18:15:22.549597+00:00",
+  "pending_count": 1477,
   "pending": [
     {
       "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
@@ -32,6 +32,17 @@
       "source": "OpenAI",
       "companies": [
         "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "score": 30,
+      "fetched_at": "2026-12-15",
+      "source": "Ars Technica",
+      "companies": [
+        "google"
       ],
       "topics": []
     },
@@ -98,6 +109,19 @@
       ],
       "topics": [
         "regulation"
+      ]
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "score": 26,
+      "fetched_at": "2026-12-15",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
       ]
     },
     {
@@ -176,6 +200,17 @@
       "source": "OpenAI",
       "companies": [
         "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "score": 24,
+      "fetched_at": "2026-12-15",
+      "source": "Hugging Face",
+      "companies": [
+        "nvidia"
       ],
       "topics": []
     },
