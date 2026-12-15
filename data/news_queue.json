@@ -754,6 +754,22 @@
       "topic": "agentic"
     },
     {
+      "title": "Nvidia says nearly 1/5 of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision",
+      "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
+      "score": 40,
+      "fetched_at": "2026-12-15",
+      "source": "VentureBeat",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [
+        "agentic",
+        "open_source"
+      ],
+      "company": "nvidia",
+      "topic": "agentic"
+    },
+    {
       "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
       "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
       "score": 39,
@@ -27219,7 +27235,7 @@
     {
       "date": "2026-12-15",
       "posts": 2,
-      "items_processed": 116820,
+      "items_processed": 119364,
       "estimated_tokens": 0
     }
   ]

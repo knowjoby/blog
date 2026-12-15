@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-15T22:36:59.625220+00:00",
-  "pending_count": 1485,
+  "updated_at_utc": "2026-12-15T23:11:17.911815+00:00",
+  "pending_count": 1486,
   "pending": [
     {
       "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
@@ -24,6 +24,20 @@
         "google"
       ],
       "topics": []
+    },
+    {
+      "title": "Nvidia says nearly 1/5 of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision",
+      "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
+      "score": 40,
+      "fetched_at": "2026-12-15",
+      "source": "VentureBeat",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [
+        "agentic",
+        "open_source"
+      ]
     },
     {
       "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
