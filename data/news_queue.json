@@ -205,6 +205,19 @@
       "topic": ""
     },
     {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "score": 49,
+      "fetched_at": "2026-12-16",
+      "source": "The Verge",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "OpenAI models are coming to Google Cloud",
       "url": "https://openai.com/index/openai-models-google-cloud",
       "score": 48,
@@ -10010,6 +10023,19 @@
       "topic": ""
     },
     {
+      "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+      "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+      "score": 24,
+      "fetched_at": "2026-12-16",
+      "source": "VentureBeat",
+      "companies": [
+        "google"
+      ],
+      "topics": [],
+      "company": "google",
+      "topic": ""
+    },
+    {
       "title": "Introducing GPT-5.1 for developers",
       "url": "https://openai.com/index/gpt-5-1-for-developers",
       "score": 22,
@@ -16477,6 +16503,20 @@
       "topics": [],
       "company": "perplexity",
       "topic": ""
+    },
+    {
+      "title": "100% or it isn\u2019t governance: Inside the first McKnight Agent Trust Index Benchmark",
+      "url": "https://venturebeat.com/security/100-or-it-isnt-governance-inside-the-first-mcknight-agent-trust-index-benchmark",
+      "score": 16,
+      "fetched_at": "2026-12-16",
+      "source": "VentureBeat",
+      "companies": [],
+      "topics": [
+        "agentic",
+        "regulation"
+      ],
+      "company": "",
+      "topic": "agentic"
     },
     {
       "title": "The Download: AI\u2019s impacts on cryptography and medicine",
@@ -27436,7 +27476,7 @@
     {
       "date": "2026-12-16",
       "posts": 1,
-      "items_processed": 86510,
+      "items_processed": 89057,
       "estimated_tokens": 0
     }
   ]
