@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-16T10:10:01.340811+00:00",
-  "pending_count": 1485,
+  "updated_at_utc": "2026-12-16T10:35:23.031263+00:00",
+  "pending_count": 1486,
   "pending": [
     {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -10,6 +10,17 @@
       "source": "TechCrunch",
       "companies": [
         "meta"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "score": 18,
+      "fetched_at": "2026-12-16",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
       ],
       "topics": []
     },
