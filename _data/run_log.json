@@ -1,40 +1,5 @@
 [
   {
-    "ran_at": "2026-12-15 22:10:17 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 1,
-    "posts_created": 1,
-    "queued": 0,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 1
-      },
-      "rss": {
-        "raw": 2540,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 1
-      }
-    },
-    "posts": [
-      {
-        "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-        "file": "_posts/2026-12-15-former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app.md",
-        "score": 100,
-        "tags": [
-          "openai",
-          "anthropic",
-          "google",
-          "microsoft",
-          "coding"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-15 22:40:17 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 1,
@@ -1129,6 +1094,28 @@
         "feeds_ok": 9,
         "feeds_failed": 1,
         "candidates": 3
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-16 22:37:54 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 0,
+    "posts_created": 0,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 0
+      },
+      "rss": {
+        "raw": 2548,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 0
       }
     },
     "posts": []
