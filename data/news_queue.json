@@ -4678,19 +4678,6 @@
       "topic": "coding"
     },
     {
-      "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "score": 24,
-      "fetched_at": "2026-12-01",
-      "source": "MIT Tech Review",
-      "companies": [
-        "anthropic"
-      ],
-      "topics": [],
-      "company": "anthropic",
-      "topic": ""
-    },
-    {
       "title": "SpaceX is planning to launch $19 billion of chips into space every year",
       "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
       "score": 24,
@@ -10136,19 +10123,6 @@
       ],
       "company": "",
       "topic": "agentic"
-    },
-    {
-      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
-      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
-      "score": 18,
-      "fetched_at": "2026-12-01",
-      "source": "Wired",
-      "companies": [
-        "nvidia"
-      ],
-      "topics": [],
-      "company": "nvidia",
-      "topic": ""
     },
     {
       "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -16321,19 +16295,6 @@
       "topics": [],
       "company": "perplexity",
       "topic": ""
-    },
-    {
-      "title": "How to catch AI privacy violations in data pipelines and agent workflows before release",
-      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
-      "score": 14,
-      "fetched_at": "2026-12-01",
-      "source": "VentureBeat",
-      "companies": [],
-      "topics": [
-        "agentic"
-      ],
-      "company": "",
-      "topic": "agentic"
     },
     {
       "title": "The Download: AI\u2019s impacts on cryptography and medicine",
@@ -27249,6 +27210,12 @@
       "date": "2026-12-15",
       "posts": 2,
       "items_processed": 121908,
+      "estimated_tokens": 0
+    },
+    {
+      "date": "2026-12-16",
+      "posts": 0,
+      "items_processed": 2544,
       "estimated_tokens": 0
     }
   ]

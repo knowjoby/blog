@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-15T23:36:19.556603+00:00",
-  "pending_count": 1487,
+  "updated_at_utc": "2026-12-16T00:27:57.996754+00:00",
+  "pending_count": 1484,
   "pending": [
     {
       "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
@@ -16716,39 +16716,6 @@
         "huggingface"
       ],
       "topics": []
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "score": 24,
-      "fetched_at": "2026-12-01",
-      "source": "MIT Tech Review",
-      "companies": [
-        "anthropic"
-      ],
-      "topics": []
-    },
-    {
-      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
-      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
-      "score": 18,
-      "fetched_at": "2026-12-01",
-      "source": "Wired",
-      "companies": [
-        "nvidia"
-      ],
-      "topics": []
-    },
-    {
-      "title": "How to catch AI privacy violations in data pipelines and agent workflows before release",
-      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
-      "score": 14,
-      "fetched_at": "2026-12-01",
-      "source": "VentureBeat",
-      "companies": [],
-      "topics": [
-        "agentic"
-      ]
     }
   ]
 }
