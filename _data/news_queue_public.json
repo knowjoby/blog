@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-16T15:34:56.310458+00:00",
-  "pending_count": 1497,
+  "updated_at_utc": "2026-12-16T16:08:53.953415+00:00",
+  "pending_count": 1500,
   "pending": [
     {
       "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
@@ -45,6 +45,17 @@
         "openai"
       ],
       "topics": []
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "score": 37,
+      "fetched_at": "2026-12-16",
+      "source": "The Verge",
+      "companies": [],
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
@@ -113,6 +124,17 @@
       "topics": []
     },
     {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 18,
+      "fetched_at": "2026-12-16",
+      "source": "Google AI",
+      "companies": [
+        "google"
+      ],
+      "topics": []
+    },
+    {
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
       "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
       "score": 18,
@@ -144,6 +166,17 @@
       "topics": [
         "ai"
       ]
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "score": 10,
+      "fetched_at": "2026-12-16",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
     },
     {
       "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",

@@ -1042,6 +1042,19 @@
       "topic": "ai"
     },
     {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "score": 37,
+      "fetched_at": "2026-12-16",
+      "source": "The Verge",
+      "companies": [],
+      "topics": [
+        "ai"
+      ],
+      "company": "",
+      "topic": "ai"
+    },
+    {
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "score": 36,
@@ -15931,6 +15944,19 @@
       "topic": ""
     },
     {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 18,
+      "fetched_at": "2026-12-16",
+      "source": "Google AI",
+      "companies": [
+        "google"
+      ],
+      "topics": [],
+      "company": "google",
+      "topic": ""
+    },
+    {
       "title": "Frontier AI regulation: Managing emerging risks to public safety",
       "url": "https://openai.com/index/frontier-ai-regulation",
       "score": 17,
@@ -19850,6 +19876,19 @@
       "url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-transformers",
       "score": 10,
       "fetched_at": "2026-12-14",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": [],
+      "company": "huggingface",
+      "topic": ""
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "score": 10,
+      "fetched_at": "2026-12-16",
       "source": "Hugging Face",
       "companies": [
         "huggingface"
@@ -27397,7 +27436,7 @@
     {
       "date": "2026-12-16",
       "posts": 1,
-      "items_processed": 83963,
+      "items_processed": 86510,
       "estimated_tokens": 0
     }
   ]
