@@ -179,6 +179,19 @@
       "topic": ""
     },
     {
+      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+      "score": 49,
+      "fetched_at": "2026-12-16",
+      "source": "The Verge",
+      "companies": [
+        "meta"
+      ],
+      "topics": [],
+      "company": "meta",
+      "topic": ""
+    },
+    {
       "title": "OpenAI models are coming to Google Cloud",
       "url": "https://openai.com/index/openai-models-google-cloud",
       "score": 48,
@@ -1589,6 +1602,19 @@
       "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
       "score": 33,
       "fetched_at": "2026-12-11",
+      "source": "The Verge",
+      "companies": [],
+      "topics": [
+        "robotics"
+      ],
+      "company": "",
+      "topic": "robotics"
+    },
+    {
+      "title": "Avride\u2019s delivery robots are taking over Jersey City \u2014\u00a0your town could be next",
+      "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+      "score": 33,
+      "fetched_at": "2026-12-16",
       "source": "The Verge",
       "companies": [],
       "topics": [
@@ -25608,6 +25634,19 @@
       "topics": [
         "agentic"
       ]
+    },
+    {
+      "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "score": 79,
+      "file": "_posts/2026-12-16-states-sue-ai-giants-to-halt-ultrahazardous-ai-development.md",
+      "posted_at": "2026-12-16",
+      "companies": [
+        "openai",
+        "anthropic",
+        "meta"
+      ],
+      "topics": []
     }
   ],
   "daily_usage": [
@@ -27318,8 +27357,8 @@
     },
     {
       "date": "2026-12-16",
-      "posts": 0,
-      "items_processed": 73783,
+      "posts": 1,
+      "items_processed": 76328,
       "estimated_tokens": 0
     }
   ]
