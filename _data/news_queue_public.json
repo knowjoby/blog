@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-16T12:13:42.607240+00:00",
-  "pending_count": 1489,
+  "updated_at_utc": "2026-12-16T12:36:00.471209+00:00",
+  "pending_count": 1490,
   "pending": [
     {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -41,6 +41,17 @@
       "score": 18,
       "fetched_at": "2026-12-16",
       "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "score": 18,
+      "fetched_at": "2026-12-16",
+      "source": "Ars Technica",
       "companies": [
         "openai"
       ],
