@@ -10048,6 +10048,32 @@
       "topic": ""
     },
     {
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "score": 24,
+      "fetched_at": "2026-12-17",
+      "source": "Ars Technica",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
+      "topic": ""
+    },
+    {
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists\u2019 Help",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "score": 24,
+      "fetched_at": "2026-12-17",
+      "source": "Wired",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": [],
+      "company": "anthropic",
+      "topic": ""
+    },
+    {
       "title": "Introducing GPT-5.1 for developers",
       "url": "https://openai.com/index/gpt-5-1-for-developers",
       "score": 22,
@@ -16887,6 +16913,32 @@
       "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "score": 14,
       "fetched_at": "2026-12-16",
+      "source": "TechCrunch",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ],
+      "company": "",
+      "topic": "agentic"
+    },
+    {
+      "title": "Pool introduces \u2018Sign in with Photos\u2019 to give apps smarter access to your camera roll",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "score": 14,
+      "fetched_at": "2026-12-17",
+      "source": "TechCrunch",
+      "companies": [],
+      "topics": [
+        "coding"
+      ],
+      "company": "",
+      "topic": "coding"
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "score": 14,
+      "fetched_at": "2026-12-17",
       "source": "TechCrunch",
       "companies": [],
       "topics": [
@@ -27470,7 +27522,7 @@
     {
       "date": "2026-12-17",
       "posts": 1,
-      "items_processed": 89199,
+      "items_processed": 91750,
       "estimated_tokens": 0
     }
   ]
