@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-17T03:36:17.339278+00:00",
-  "pending_count": 1495,
+  "updated_at_utc": "2026-12-17T04:11:45.112770+00:00",
+  "pending_count": 1496,
   "pending": [
     {
       "title": "How NVIDIA scales expertise with ChatGPT Work",
@@ -78,6 +78,17 @@
       "topics": [
         "coding"
       ]
+    },
+    {
+      "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40",
+      "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
+      "score": 30,
+      "fetched_at": "2026-12-17",
+      "source": "VentureBeat",
+      "companies": [
+        "meta"
+      ],
+      "topics": []
     },
     {
       "title": "The next phase of OpenAI’s Education for Countries",
