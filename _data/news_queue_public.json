@@ -1,7 +1,18 @@
 {
-  "updated_at_utc": "2026-12-17T18:10:01.069145+00:00",
-  "pending_count": 1509,
+  "updated_at_utc": "2026-12-17T18:35:32.929802+00:00",
+  "pending_count": 1512,
   "pending": [
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "score": 43,
+      "fetched_at": "2026-12-17",
+      "source": "The Verge",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": []
+    },
     {
       "title": "How NVIDIA scales expertise with ChatGPT Work",
       "url": "https://openai.com/index/nvidia/chatgpt-work",
@@ -15,6 +26,18 @@
       "topics": []
     },
     {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "score": 40,
+      "fetched_at": "2026-12-17",
+      "source": "TechCrunch",
+      "companies": [
+        "openai",
+        "mistral"
+      ],
+      "topics": []
+    },
+    {
       "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
       "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
       "score": 39,
@@ -24,6 +47,18 @@
       "topics": [
         "agentic"
       ]
+    },
+    {
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "score": 36,
+      "fetched_at": "2026-12-17",
+      "source": "Wired",
+      "companies": [
+        "openai",
+        "anthropic"
+      ],
+      "topics": []
     },
     {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",

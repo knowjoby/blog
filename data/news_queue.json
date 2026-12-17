@@ -549,6 +549,19 @@
       "topic": ""
     },
     {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "score": 43,
+      "fetched_at": "2026-12-17",
+      "source": "The Verge",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": [],
+      "company": "anthropic",
+      "topic": ""
+    },
+    {
       "title": "Procgen and MineRL Competitions",
       "url": "https://openai.com/index/procgen-minerl-competitions",
       "score": 42,
@@ -833,6 +846,20 @@
       ],
       "company": "nvidia",
       "topic": "agentic"
+    },
+    {
+      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "score": 40,
+      "fetched_at": "2026-12-17",
+      "source": "TechCrunch",
+      "companies": [
+        "openai",
+        "mistral"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
     },
     {
       "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
@@ -1190,6 +1217,20 @@
       ],
       "company": "",
       "topic": "coding"
+    },
+    {
+      "title": "AI Insiders Want to Audit Frontier Labs Using\u2014You Guessed It\u2014More AI",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "score": 36,
+      "fetched_at": "2026-12-17",
+      "source": "Wired",
+      "companies": [
+        "openai",
+        "anthropic"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
     },
     {
       "title": "OpenAI named a Leader in enterprise coding agents by Gartner",
@@ -27574,7 +27615,7 @@
     {
       "date": "2026-12-17",
       "posts": 1,
-      "items_processed": 96855,
+      "items_processed": 99408,
       "estimated_tokens": 0
     }
   ]
