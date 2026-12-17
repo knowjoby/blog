@@ -10167,6 +10167,19 @@
       "topic": ""
     },
     {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "score": 24,
+      "fetched_at": "2026-12-17",
+      "source": "TechCrunch",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
+      "topic": ""
+    },
+    {
       "title": "Introducing GPT-5.1 for developers",
       "url": "https://openai.com/index/gpt-5-1-for-developers",
       "score": 22,
@@ -25950,6 +25963,20 @@
       "topics": [
         "regulation"
       ]
+    },
+    {
+      "title": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+      "score": 56,
+      "file": "_posts/2026-12-17-crowdstrike-is-betting-439-billion-on-ai-agent-security-but-most-compa.md",
+      "posted_at": "2026-12-17",
+      "companies": [
+        "openai",
+        "anthropic"
+      ],
+      "topics": [
+        "agentic"
+      ]
     }
   ],
   "daily_usage": [
@@ -27666,8 +27693,8 @@
     },
     {
       "date": "2026-12-17",
-      "posts": 1,
-      "items_processed": 109620,
+      "posts": 2,
+      "items_processed": 112173,
       "estimated_tokens": 0
     }
   ]
