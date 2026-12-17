@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-17T09:10:12.886093+00:00",
-  "pending_count": 1496,
+  "updated_at_utc": "2026-12-17T09:35:00.039241+00:00",
+  "pending_count": 1497,
   "pending": [
     {
       "title": "How NVIDIA scales expertise with ChatGPT Work",
@@ -711,6 +711,17 @@
     {
       "title": "Apple is getting this wrong",
       "url": "https://openai.com/index/apple-is-getting-this-wrong",
+      "score": 18,
+      "fetched_at": "2026-12-17",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
       "score": 18,
       "fetched_at": "2026-12-17",
       "source": "OpenAI",
