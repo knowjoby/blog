@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-17T16:10:20.519739+00:00",
-  "pending_count": 1499,
+  "updated_at_utc": "2026-12-17T16:35:08.227900+00:00",
+  "pending_count": 1501,
   "pending": [
     {
       "title": "How NVIDIA scales expertise with ChatGPT Work",
@@ -177,6 +177,17 @@
       "source": "VentureBeat",
       "companies": [
         "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Microsoft and NVIDIA are redefining where AI runs",
+      "url": "https://venturebeat.com/infrastructure/microsoft-and-nvidia-are-redefining-where-ai-runs",
+      "score": 24,
+      "fetched_at": "2026-12-17",
+      "source": "VentureBeat",
+      "companies": [
+        "nvidia"
       ],
       "topics": []
     },
@@ -496,6 +507,17 @@
       "source": "OpenAI",
       "companies": [
         "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Your GPU capacity problem may be a cache problem",
+      "url": "https://venturebeat.com/infrastructure/your-gpu-capacity-problem-may-be-a-cache-problem",
+      "score": 18,
+      "fetched_at": "2026-12-17",
+      "source": "VentureBeat",
+      "companies": [
+        "nvidia"
       ],
       "topics": []
     },
