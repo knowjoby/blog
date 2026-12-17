@@ -1,7 +1,18 @@
 {
-  "updated_at_utc": "2026-12-17T18:35:32.929802+00:00",
-  "pending_count": 1512,
+  "updated_at_utc": "2026-12-17T19:07:43.959274+00:00",
+  "pending_count": 1514,
   "pending": [
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "score": 43,
+      "fetched_at": "2026-12-17",
+      "source": "The Verge",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
     {
       "title": "You can use Claude to dictate text in other apps and websites now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
@@ -586,6 +597,17 @@
       "source": "Ars Technica",
       "companies": [
         "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "score": 22,
+      "fetched_at": "2026-12-17",
+      "source": "Wired",
+      "companies": [
+        "mistral"
       ],
       "topics": []
     },

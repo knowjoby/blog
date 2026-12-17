@@ -562,6 +562,19 @@
       "topic": ""
     },
     {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "score": 43,
+      "fetched_at": "2026-12-17",
+      "source": "The Verge",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "Procgen and MineRL Competitions",
       "url": "https://openai.com/index/procgen-minerl-competitions",
       "score": 42,
@@ -10233,6 +10246,19 @@
       ],
       "company": "",
       "topic": "agentic"
+    },
+    {
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China\u2019s",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "score": 22,
+      "fetched_at": "2026-12-17",
+      "source": "Wired",
+      "companies": [
+        "mistral"
+      ],
+      "topics": [],
+      "company": "mistral",
+      "topic": ""
     },
     {
       "title": "Multimodal Embedding & Reranker Models with Sentence Transformers",
@@ -27615,7 +27641,7 @@
     {
       "date": "2026-12-17",
       "posts": 1,
-      "items_processed": 99408,
+      "items_processed": 101961,
       "estimated_tokens": 0
     }
   ]
