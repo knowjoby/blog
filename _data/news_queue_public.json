@@ -1,7 +1,18 @@
 {
-  "updated_at_utc": "2026-12-17T21:35:15.437043+00:00",
-  "pending_count": 1517,
+  "updated_at_utc": "2026-12-17T22:07:37.209883+00:00",
+  "pending_count": 1519,
   "pending": [
+    {
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "score": 43,
+      "fetched_at": "2026-12-17",
+      "source": "The Verge",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
     {
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
@@ -630,6 +641,17 @@
       "source": "Wired",
       "companies": [
         "mistral"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "score": 20,
+      "fetched_at": "2026-12-17",
+      "source": "Ars Technica",
+      "companies": [
+        "openai"
       ],
       "topics": []
     },

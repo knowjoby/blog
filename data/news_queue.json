@@ -575,6 +575,19 @@
       "topic": ""
     },
     {
+      "title": "Congress found a guy they\u2019re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "score": 43,
+      "fetched_at": "2026-12-17",
+      "source": "The Verge",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
+      "topic": ""
+    },
+    {
       "title": "Procgen and MineRL Competitions",
       "url": "https://openai.com/index/procgen-minerl-competitions",
       "score": 42,
@@ -10379,6 +10392,19 @@
       ],
       "topics": [],
       "company": "nvidia",
+      "topic": ""
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "score": 20,
+      "fetched_at": "2026-12-17",
+      "source": "Ars Technica",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
       "topic": ""
     },
     {
@@ -27694,7 +27720,7 @@
     {
       "date": "2026-12-17",
       "posts": 2,
-      "items_processed": 114726,
+      "items_processed": 117279,
       "estimated_tokens": 0
     }
   ]
