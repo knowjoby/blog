@@ -1,38 +1,5 @@
 [
   {
-    "ran_at": "2026-12-16 19:40:37 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 3,
-    "posts_created": 1,
-    "queued": 2,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 3
-      },
-      "rss": {
-        "raw": 2545,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 3
-      }
-    },
-    "posts": [
-      {
-        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-        "file": "_posts/2026-12-16-states-sue-ai-giants-to-halt-ultrahazardous-ai-development.md",
-        "score": 79,
-        "tags": [
-          "openai",
-          "anthropic",
-          "meta"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-16 20:05:29 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
@@ -1101,6 +1068,28 @@
   },
   {
     "ran_at": "2026-12-17 19:39:22 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 1,
+    "posts_created": 0,
+    "queued": 1,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 1
+      },
+      "rss": {
+        "raw": 2549,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 1
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-17 20:05:14 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 1,
     "posts_created": 0,
