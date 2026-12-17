@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-17T01:10:41.162794+00:00",
-  "pending_count": 1494,
+  "updated_at_utc": "2026-12-17T01:37:40.399889+00:00",
+  "pending_count": 1495,
   "pending": [
     {
       "title": "How NVIDIA scales expertise with ChatGPT Work",
@@ -146,6 +146,17 @@
       "topics": [
         "agentic"
       ]
+    },
+    {
+      "title": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "score": 24,
+      "fetched_at": "2026-12-17",
+      "source": "VentureBeat",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
     },
     {
       "title": "Uber uses OpenAI to help people earn smarter and book faster",

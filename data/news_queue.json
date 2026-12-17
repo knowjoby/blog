@@ -9983,6 +9983,19 @@
       "topic": ""
     },
     {
+      "title": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "score": 24,
+      "fetched_at": "2026-12-17",
+      "source": "VentureBeat",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "Introducing GPT-5.1 for developers",
       "url": "https://openai.com/index/gpt-5-1-for-developers",
       "score": 22,
@@ -27379,7 +27392,7 @@
     {
       "date": "2026-12-17",
       "posts": 1,
-      "items_processed": 7644,
+      "items_processed": 10192,
       "estimated_tokens": 0
     }
   ]
