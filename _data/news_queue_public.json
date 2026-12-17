@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-17T17:08:25.599254+00:00",
-  "pending_count": 1505,
+  "updated_at_utc": "2026-12-17T17:35:14.423268+00:00",
+  "pending_count": 1506,
   "pending": [
     {
       "title": "How NVIDIA scales expertise with ChatGPT Work",
@@ -700,6 +700,17 @@
     {
       "title": "GPT-5.5 Instant: smarter, clearer, and more personalized",
       "url": "https://openai.com/index/gpt-5-5-instant",
+      "score": 18,
+      "fetched_at": "2026-12-17",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
       "score": 18,
       "fetched_at": "2026-12-17",
       "source": "OpenAI",
