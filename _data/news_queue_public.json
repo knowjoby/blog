@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-18T16:10:46.591719+00:00",
-  "pending_count": 1513,
+  "updated_at_utc": "2026-12-18T16:35:06.955191+00:00",
+  "pending_count": 1514,
   "pending": [
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -213,6 +213,17 @@
     {
       "title": "Introducing Trusted Contact in ChatGPT",
       "url": "https://openai.com/index/introducing-trusted-contact-in-chatgpt",
+      "score": 24,
+      "fetched_at": "2026-12-18",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "score": 24,
       "fetched_at": "2026-12-18",
       "source": "OpenAI",
