@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-18T13:09:20.641563+00:00",
-  "pending_count": 1510,
+  "updated_at_utc": "2026-12-18T13:35:47.072348+00:00",
+  "pending_count": 1511,
   "pending": [
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -60,6 +60,19 @@
         "huggingface"
       ],
       "topics": []
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "score": 33,
+      "fetched_at": "2026-12-18",
+      "source": "Hugging Face",
+      "companies": [],
+      "topics": [
+        "agentic",
+        "reasoning",
+        "coding"
+      ]
     },
     {
       "title": "David Vélez and Robin Vince join the boards of the OpenAI Foundation and OpenAI Group PBC",

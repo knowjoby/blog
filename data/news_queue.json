@@ -1739,6 +1739,21 @@
       "topic": "robotics"
     },
     {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "score": 33,
+      "fetched_at": "2026-12-18",
+      "source": "Hugging Face",
+      "companies": [],
+      "topics": [
+        "agentic",
+        "reasoning",
+        "coding"
+      ],
+      "company": "",
+      "topic": "agentic"
+    },
+    {
       "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
       "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
       "score": 32,
@@ -27616,7 +27631,7 @@
     {
       "date": "2026-12-18",
       "posts": 1,
-      "items_processed": 70640,
+      "items_processed": 72349,
       "estimated_tokens": 0
     }
   ]
