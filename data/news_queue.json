@@ -601,6 +601,22 @@
       "topic": ""
     },
     {
+      "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "score": 43,
+      "fetched_at": "2026-12-18",
+      "source": "Google AI",
+      "companies": [
+        "google"
+      ],
+      "topics": [
+        "agentic",
+        "robotics"
+      ],
+      "company": "google",
+      "topic": "agentic"
+    },
+    {
       "title": "Procgen and MineRL Competitions",
       "url": "https://openai.com/index/procgen-minerl-competitions",
       "score": 42,
@@ -1633,6 +1649,22 @@
       "topics": [],
       "company": "nvidia",
       "topic": ""
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "score": 34,
+      "fetched_at": "2026-12-18",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic",
+        "regulation"
+      ],
+      "company": "openai",
+      "topic": "agentic"
     },
     {
       "title": "Tesla shareholders lavish praise on Elon Musk and his robots \u2014 and avoid SpaceX merger talks",
@@ -3688,6 +3720,19 @@
       ],
       "topics": [],
       "company": "openai",
+      "topic": ""
+    },
+    {
+      "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "score": 30,
+      "fetched_at": "2026-12-18",
+      "source": "VentureBeat",
+      "companies": [
+        "google"
+      ],
+      "topics": [],
+      "company": "google",
       "topic": ""
     },
     {
@@ -27709,7 +27754,7 @@
     {
       "date": "2026-12-18",
       "posts": 1,
-      "items_processed": 92874,
+      "items_processed": 94587,
       "estimated_tokens": 0
     }
   ]

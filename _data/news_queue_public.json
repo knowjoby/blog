@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-18T19:34:58.258641+00:00",
-  "pending_count": 1517,
+  "updated_at_utc": "2026-12-18T20:10:05.796511+00:00",
+  "pending_count": 1520,
   "pending": [
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -23,6 +23,20 @@
         "meta"
       ],
       "topics": []
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "score": 43,
+      "fetched_at": "2026-12-18",
+      "source": "Google AI",
+      "companies": [
+        "google"
+      ],
+      "topics": [
+        "agentic",
+        "robotics"
+      ]
     },
     {
       "title": "OpenAI named a Leader in enterprise coding agents by Gartner",
@@ -48,6 +62,20 @@
         "mistral"
       ],
       "topics": []
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "score": 34,
+      "fetched_at": "2026-12-18",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic",
+        "regulation"
+      ]
     },
     {
       "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
@@ -86,6 +114,17 @@
       "topics": [
         "regulation"
       ]
+    },
+    {
+      "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "score": 30,
+      "fetched_at": "2026-12-18",
+      "source": "VentureBeat",
+      "companies": [
+        "google"
+      ],
+      "topics": []
     },
     {
       "title": "Introducing OpenAI Privacy Filter",
