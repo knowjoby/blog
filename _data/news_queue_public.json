@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-18T04:36:06.915919+00:00",
-  "pending_count": 1506,
+  "updated_at_utc": "2026-12-18T05:09:44.164865+00:00",
+  "pending_count": 1507,
   "pending": [
     {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -259,6 +259,17 @@
       "source": "OpenAI",
       "companies": [
         "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "score": 24,
+      "fetched_at": "2026-12-18",
+      "source": "Hugging Face",
+      "companies": [
+        "nvidia"
       ],
       "topics": []
     },
