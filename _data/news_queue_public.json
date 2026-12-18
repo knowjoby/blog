@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-18T05:35:10.289898+00:00",
-  "pending_count": 1507,
+  "updated_at_utc": "2026-12-18T06:16:26.878878+00:00",
+  "pending_count": 1508,
   "pending": [
     {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -25,6 +25,18 @@
       "topics": [
         "coding"
       ]
+    },
+    {
+      "title": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU",
+      "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
+      "score": 34,
+      "fetched_at": "2026-12-18",
+      "source": "VentureBeat",
+      "companies": [
+        "nvidia",
+        "mistral"
+      ],
+      "topics": []
     },
     {
       "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
