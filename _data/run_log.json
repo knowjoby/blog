@@ -1,38 +1,5 @@
 [
   {
-    "ran_at": "2026-12-17 05:53:59 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 1,
-    "posts_created": 1,
-    "queued": 0,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 1
-      },
-      "rss": {
-        "raw": 2548,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 1
-      }
-    },
-    "posts": [
-      {
-        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-        "file": "_posts/2026-12-17-former-ai-researchers-allege-openai-and-anthropic-bent-safety-standard.md",
-        "score": 56,
-        "tags": [
-          "openai",
-          "anthropic",
-          "regulation"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-17 06:14:01 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 71,
@@ -1120,5 +1087,38 @@
       }
     },
     "posts": []
+  },
+  {
+    "ran_at": "2026-12-18 06:14:18 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 37,
+    "posts_created": 1,
+    "queued": 36,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 37
+      },
+      "rss": {
+        "raw": 2553,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 37
+      }
+    },
+    "posts": [
+      {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "file": "_posts/2026-12-18-joint-statement-on-transition-to-post-quantum-cryptography.md",
+        "score": 54,
+        "tags": [
+          "openai",
+          "anthropic",
+          "meta"
+        ]
+      }
+    ]
   }
 ]
