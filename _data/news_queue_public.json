@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-18T21:36:18.215064+00:00",
-  "pending_count": 1521,
+  "updated_at_utc": "2026-12-18T22:07:30.174288+00:00",
+  "pending_count": 1522,
   "pending": [
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -378,6 +378,17 @@
       "source": "Hugging Face",
       "companies": [
         "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "score": 24,
+      "fetched_at": "2026-12-18",
+      "source": "Ars Technica",
+      "companies": [
+        "google"
       ],
       "topics": []
     },
