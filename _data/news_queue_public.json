@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-18T16:35:06.955191+00:00",
-  "pending_count": 1514,
+  "updated_at_utc": "2026-12-18T17:08:15.904968+00:00",
+  "pending_count": 1515,
   "pending": [
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -471,6 +471,17 @@
       "source": "OpenAI",
       "companies": [
         "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "score": 18,
+      "fetched_at": "2026-12-18",
+      "source": "Ars Technica",
+      "companies": [
+        "google"
       ],
       "topics": []
     },
