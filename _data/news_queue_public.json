@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-18T17:08:15.904968+00:00",
-  "pending_count": 1515,
+  "updated_at_utc": "2026-12-18T17:34:51.297498+00:00",
+  "pending_count": 1517,
   "pending": [
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -387,8 +387,30 @@
       "topics": []
     },
     {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "score": 18,
+      "fetched_at": "2026-12-18",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
       "title": "Making ChatGPT better for clinicians",
       "url": "https://openai.com/index/making-chatgpt-better-for-clinicians",
+      "score": 18,
+      "fetched_at": "2026-12-18",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "score": 18,
       "fetched_at": "2026-12-18",
       "source": "OpenAI",
