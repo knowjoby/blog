@@ -15796,6 +15796,19 @@
       "topic": ""
     },
     {
+      "title": "\u2018Artificial\u2019 Roasts AI\u2019s Creators\u2014and Sends a Dark Warning About Its Dangers",
+      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "score": 18,
+      "fetched_at": "2026-12-21",
+      "source": "Wired",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "Frontier AI regulation: Managing emerging risks to public safety",
       "url": "https://openai.com/index/frontier-ai-regulation",
       "score": 17,
@@ -25527,6 +25540,19 @@
         "huggingface"
       ],
       "topics": []
+    },
+    {
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "score": 79,
+      "file": "_posts/2026-12-21-when-we-look-at-ai-all-we-see-is-ourselves.md",
+      "posted_at": "2026-12-21",
+      "companies": [
+        "openai",
+        "anthropic",
+        "nvidia"
+      ],
+      "topics": []
     }
   ],
   "daily_usage": [
@@ -27267,8 +27293,8 @@
     },
     {
       "date": "2026-12-21",
-      "posts": 1,
-      "items_processed": 42900,
+      "posts": 2,
+      "items_processed": 44616,
       "estimated_tokens": 0
     }
   ]
