@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-21T19:07:58.516486+00:00",
-  "pending_count": 1490,
+  "updated_at_utc": "2026-12-21T19:35:33.274997+00:00",
+  "pending_count": 1492,
   "pending": [
     {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
@@ -88,6 +88,17 @@
       "topics": []
     },
     {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "score": 30,
+      "fetched_at": "2026-12-21",
+      "source": "TechCrunch",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": []
+    },
+    {
       "title": "OpenAI, Grupo Folha and Grupo UOL announce strategic content partnership",
       "url": "https://openai.com/index/grupo-folha-grupo-uol-partnership",
       "score": 30,
@@ -155,6 +166,17 @@
       "source": "Wired",
       "companies": [
         "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "score": 24,
+      "fetched_at": "2026-12-21",
+      "source": "MIT Tech Review",
+      "companies": [
+        "anthropic"
       ],
       "topics": []
     },
