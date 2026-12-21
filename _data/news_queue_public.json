@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-21T17:08:08.039684+00:00",
-  "pending_count": 1487,
+  "updated_at_utc": "2026-12-21T17:36:31.334391+00:00",
+  "pending_count": 1488,
   "pending": [
     {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
@@ -582,6 +582,17 @@
       "score": 11,
       "fetched_at": "2026-12-21",
       "source": "VentureBeat",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "score": 11,
+      "fetched_at": "2026-12-21",
+      "source": "Hugging Face",
       "companies": [],
       "topics": [
         "agentic"
