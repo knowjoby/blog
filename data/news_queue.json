@@ -25489,6 +25489,18 @@
       "topics": [
         "agentic"
       ]
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "score": 59,
+      "file": "_posts/2026-12-21-openai-says-an-experimental-ai-model-unexpectedly-trained-a-daughter-a.md",
+      "posted_at": "2026-12-21",
+      "companies": [
+        "openai",
+        "huggingface"
+      ],
+      "topics": []
     }
   ],
   "daily_usage": [
@@ -27229,8 +27241,8 @@
     },
     {
       "date": "2026-12-21",
-      "posts": 0,
-      "items_processed": 6864,
+      "posts": 1,
+      "items_processed": 8580,
       "estimated_tokens": 0
     }
   ]
