@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-21T16:35:48.934289+00:00",
-  "pending_count": 1484,
+  "updated_at_utc": "2026-12-21T17:08:08.039684+00:00",
+  "pending_count": 1487,
   "pending": [
     {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
@@ -48,6 +48,19 @@
       ],
       "topics": [
         "coding"
+      ]
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "score": 32,
+      "fetched_at": "2026-12-21",
+      "source": "TechCrunch",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
       ]
     },
     {
@@ -109,6 +122,18 @@
       ],
       "topics": [
         "agentic"
+      ]
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "score": 25,
+      "fetched_at": "2026-12-21",
+      "source": "TechCrunch",
+      "companies": [],
+      "topics": [
+        "agentic",
+        "coding"
       ]
     },
     {
@@ -550,6 +575,17 @@
         "openai"
       ],
       "topics": []
+    },
+    {
+      "title": "Agentic AI is rewriting the economics of AI infrastructure",
+      "url": "https://venturebeat.com/infrastructure/agentic-ai-is-rewriting-the-economics-of-ai-infrastructure",
+      "score": 11,
+      "fetched_at": "2026-12-21",
+      "source": "VentureBeat",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ]
     },
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",

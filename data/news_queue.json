@@ -2309,6 +2309,21 @@
       "topic": "coding"
     },
     {
+      "title": "OpenAI\u2019s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "score": 32,
+      "fetched_at": "2026-12-21",
+      "source": "TechCrunch",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ],
+      "company": "openai",
+      "topic": "regulation"
+    },
+    {
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "score": 31,
@@ -4768,6 +4783,20 @@
         "agentic"
       ],
       "company": "openai",
+      "topic": "agentic"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "score": 25,
+      "fetched_at": "2026-12-21",
+      "source": "TechCrunch",
+      "companies": [],
+      "topics": [
+        "agentic",
+        "coding"
+      ],
+      "company": "",
       "topic": "agentic"
     },
     {
@@ -17489,6 +17518,19 @@
       "topic": "agentic"
     },
     {
+      "title": "Agentic AI is rewriting the economics of AI infrastructure",
+      "url": "https://venturebeat.com/infrastructure/agentic-ai-is-rewriting-the-economics-of-ai-infrastructure",
+      "score": 11,
+      "fetched_at": "2026-12-21",
+      "source": "VentureBeat",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ],
+      "company": "",
+      "topic": "agentic"
+    },
+    {
       "title": "Deep double descent",
       "url": "https://openai.com/index/deep-double-descent",
       "score": 10,
@@ -27334,7 +27376,7 @@
     {
       "date": "2026-12-21",
       "posts": 2,
-      "items_processed": 60078,
+      "items_processed": 61797,
       "estimated_tokens": 0
     }
   ]
