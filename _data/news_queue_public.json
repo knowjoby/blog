@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-21T19:35:33.274997+00:00",
-  "pending_count": 1492,
+  "updated_at_utc": "2026-12-21T20:09:51.623021+00:00",
+  "pending_count": 1493,
   "pending": [
     {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
@@ -48,6 +48,19 @@
       ],
       "topics": [
         "coding"
+      ]
+    },
+    {
+      "title": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "score": 32,
+      "fetched_at": "2026-12-21",
+      "source": "VentureBeat",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
       ]
     },
     {
