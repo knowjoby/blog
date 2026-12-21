@@ -1084,6 +1084,21 @@
       "topic": "agentic"
     },
     {
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+      "score": 38,
+      "fetched_at": "2026-12-21",
+      "source": "VentureBeat",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": [
+        "agentic"
+      ],
+      "company": "anthropic",
+      "topic": "agentic"
+    },
+    {
       "title": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
       "score": 37,
@@ -10041,6 +10056,19 @@
       "topic": ""
     },
     {
+      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "score": 24,
+      "fetched_at": "2026-12-21",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "Introducing GPT-5.1 for developers",
       "url": "https://openai.com/index/gpt-5-1-for-developers",
       "score": 22,
@@ -16842,6 +16870,19 @@
       ],
       "company": "",
       "topic": "coding"
+    },
+    {
+      "title": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models",
+      "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
+      "score": 14,
+      "fetched_at": "2026-12-21",
+      "source": "VentureBeat",
+      "companies": [],
+      "topics": [
+        "open_source"
+      ],
+      "company": "",
+      "topic": "open_source"
     },
     {
       "title": "Introducing the Chatbot Guardrails Arena",
@@ -27469,7 +27510,7 @@
     {
       "date": "2026-12-21",
       "posts": 3,
-      "items_processed": 73830,
+      "items_processed": 75551,
       "estimated_tokens": 0
     }
   ]
