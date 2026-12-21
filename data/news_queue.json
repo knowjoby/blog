@@ -891,6 +891,19 @@
       "topic": "agentic"
     },
     {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "score": 39,
+      "fetched_at": "2026-12-21",
+      "source": "The Verge",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ],
+      "company": "",
+      "topic": "agentic"
+    },
+    {
       "title": "Introducing OpenAI Presence",
       "url": "https://openai.com/index/introducing-openai-presence",
       "score": 38,
@@ -15809,6 +15822,19 @@
       "topic": ""
     },
     {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "score": 18,
+      "fetched_at": "2026-12-21",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "Frontier AI regulation: Managing emerging risks to public safety",
       "url": "https://openai.com/index/frontier-ai-regulation",
       "score": 17,
@@ -27294,7 +27320,7 @@
     {
       "date": "2026-12-21",
       "posts": 2,
-      "items_processed": 49764,
+      "items_processed": 51483,
       "estimated_tokens": 0
     }
   ]
