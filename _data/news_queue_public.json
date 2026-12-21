@@ -1,10 +1,21 @@
 {
-  "updated_at_utc": "2026-12-21T22:35:06.757690+00:00",
-  "pending_count": 1500,
+  "updated_at_utc": "2026-12-21T23:08:38.909779+00:00",
+  "pending_count": 1501,
   "pending": [
     {
       "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
       "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "score": 49,
+      "fetched_at": "2026-12-21",
+      "source": "The Verge",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "score": 49,
       "fetched_at": "2026-12-21",
       "source": "The Verge",

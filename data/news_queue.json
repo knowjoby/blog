@@ -244,6 +244,19 @@
       "topic": ""
     },
     {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "score": 49,
+      "fetched_at": "2026-12-21",
+      "source": "The Verge",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [],
+      "company": "nvidia",
+      "topic": ""
+    },
+    {
       "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
       "url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
       "score": 48,
@@ -27562,7 +27575,7 @@
     {
       "date": "2026-12-21",
       "posts": 3,
-      "items_processed": 80714,
+      "items_processed": 82435,
       "estimated_tokens": 0
     }
   ]
