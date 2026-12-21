@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-21T10:35:52.870940+00:00",
-  "pending_count": 1478,
+  "updated_at_utc": "2026-12-21T11:08:54.832750+00:00",
+  "pending_count": 1480,
   "pending": [
     {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
@@ -87,6 +87,17 @@
       "topics": [
         "agentic"
       ]
+    },
+    {
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "score": 24,
+      "fetched_at": "2026-12-21",
+      "source": "Wired",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
     },
     {
       "title": "Uber brings ChatGPT Work to all employees with OpenAI",
@@ -184,6 +195,17 @@
       "source": "OpenAI",
       "companies": [
         "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "score": 18,
+      "fetched_at": "2026-12-21",
+      "source": "Wired",
+      "companies": [
+        "nvidia"
       ],
       "topics": []
     },
