@@ -1,7 +1,18 @@
 {
-  "updated_at_utc": "2026-12-21T21:35:07.702662+00:00",
-  "pending_count": 1496,
+  "updated_at_utc": "2026-12-21T22:08:57.465768+00:00",
+  "pending_count": 1500,
   "pending": [
+    {
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "score": 49,
+      "fetched_at": "2026-12-21",
+      "source": "The Verge",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
     {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
       "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
@@ -114,6 +125,17 @@
       "topics": []
     },
     {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "score": 30,
+      "fetched_at": "2026-12-21",
+      "source": "TechCrunch",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "score": 30,
@@ -203,6 +225,17 @@
       "source": "MIT Tech Review",
       "companies": [
         "anthropic"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "score": 24,
+      "fetched_at": "2026-12-21",
+      "source": "TechCrunch",
+      "companies": [
+        "microsoft"
       ],
       "topics": []
     },
@@ -330,6 +363,17 @@
     {
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "score": 18,
+      "fetched_at": "2026-12-21",
+      "source": "Wired",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
       "score": 18,
       "fetched_at": "2026-12-21",
       "source": "Wired",
