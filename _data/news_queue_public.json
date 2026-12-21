@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-21T14:10:12.432581+00:00",
-  "pending_count": 1483,
+  "updated_at_utc": "2026-12-21T14:36:12.346298+00:00",
+  "pending_count": 1484,
   "pending": [
     {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
@@ -11,6 +11,18 @@
       "companies": [
         "openai",
         "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "score": 40,
+      "fetched_at": "2026-12-21",
+      "source": "TechCrunch",
+      "companies": [
+        "openai",
+        "perplexity"
       ],
       "topics": []
     },
