@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-22T19:08:07.670598+00:00",
-  "pending_count": 1213,
+  "updated_at_utc": "2026-12-22T19:35:06.109500+00:00",
+  "pending_count": 1215,
   "pending": [
     {
       "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
@@ -1424,6 +1424,19 @@
       ]
     },
     {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
       "title": "ChatGPT agent System Card",
       "url": "https://openai.com/index/chatgpt-agent-system-card",
       "score": 26,
@@ -2043,6 +2056,17 @@
     {
       "title": "OpenAI safety practices",
       "url": "https://openai.com/index/openai-safety-update",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "score": 24,
       "fetched_at": "2026-12-22",
       "source": "OpenAI",

@@ -4369,6 +4369,21 @@
       "topic": "agentic"
     },
     {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ],
+      "company": "openai",
+      "topic": "reasoning"
+    },
+    {
       "title": "Earendil releases Pi Roam, an open-source agentic operating system",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
       "score": 25,
@@ -9468,6 +9483,19 @@
     {
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
+      "title": "An update on OpenAI\u2019s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "score": 24,
       "fetched_at": "2026-12-22",
       "source": "OpenAI",
@@ -23798,7 +23826,7 @@
     {
       "date": "2026-12-22",
       "posts": 1,
-      "items_processed": 68886,
+      "items_processed": 70611,
       "estimated_tokens": 0
     }
   ]
