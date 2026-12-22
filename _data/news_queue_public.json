@@ -1,7 +1,5741 @@
 {
-  "updated_at_utc": "2026-12-22T00:24:56.460496+00:00",
-  "pending_count": 699,
+  "updated_at_utc": "2026-12-22T00:44:41.139217+00:00",
+  "pending_count": 1208,
   "pending": [
+    {
+      "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
+      "url": "https://openai.com/index/openai-anthropic-safety-evaluation",
+      "score": 48,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai",
+        "anthropic"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Microsoft invests in and partners with OpenAI to support us building beneficial AGI",
+      "url": "https://openai.com/index/microsoft-invests-in-and-partners-with-openai",
+      "score": 48,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai",
+        "microsoft"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
+      "url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
+      "score": 48,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai",
+        "amazon"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Netomi’s lessons for scaling agentic systems into the enterprise",
+      "url": "https://openai.com/index/netomi",
+      "score": 45,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic",
+        "reasoning",
+        "regulation"
+      ]
+    },
+    {
+      "title": "Pioneering an AI clinical copilot with Penda Health",
+      "url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+      "score": 44,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai",
+        "microsoft"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "Procgen and MineRL Competitions",
+      "url": "https://openai.com/index/procgen-minerl-competitions",
+      "score": 42,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai",
+        "google"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Five defeats Dota 2 world champions",
+      "url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
+      "score": 42,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai",
+        "google"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing Aardvark: OpenAI’s agentic security researcher",
+      "url": "https://openai.com/index/introducing-aardvark",
+      "score": 41,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "OpenAI’s letter to Governor Newsom on harmonized regulation",
+      "url": "https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation",
+      "score": 41,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Meta-learning for wrestling",
+      "url": "https://openai.com/index/meta-learning-for-wrestling",
+      "score": 40,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "meta"
+      ],
+      "topics": [
+        "agentic",
+        "robotics"
+      ]
+    },
+    {
+      "title": "Review completed & Altman, Brockman to continue to lead OpenAI",
+      "url": "https://openai.com/index/review-completed-altman-brockman-to-continue-to-lead-openai",
+      "score": 38,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Pacific Northwest National Laboratory and OpenAI partner to accelerate federal permitting",
+      "url": "https://openai.com/index/pacific-northwest-national-laboratory",
+      "score": 38,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "OpenAI announces Frontier Alliance Partners",
+      "url": "https://openai.com/index/frontier-alliance-partners",
+      "score": 38,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "OpenAI announces strategic collaboration with Japan’s Digital Agency",
+      "url": "https://openai.com/global-affairs/strategic-collaboration-with-japan-digital-agency",
+      "score": 38,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Upgrading the Moderation API with our new multimodal moderation model",
+      "url": "https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model",
+      "score": 35,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "multimodal"
+      ]
+    },
+    {
+      "title": "OpenAI Robotics Symposium 2019",
+      "url": "https://openai.com/index/symposium-2019",
+      "score": 35,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "title": "Reasoning models struggle to control their chains of thought, and that’s good",
+      "url": "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
+      "score": 35,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Economics and reasoning with OpenAI o1",
+      "url": "https://openai.com/index/o1-economics",
+      "score": 35,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Coding with OpenAI o1",
+      "url": "https://openai.com/index/o1-coding",
+      "score": 35,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "Deliberative alignment: reasoning enables safer language models",
+      "url": "https://openai.com/index/deliberative-alignment",
+      "score": 35,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "OpenAI co-founds Agentic AI Foundation, donates AGENTS.md",
+      "url": "https://openai.com/index/agentic-ai-foundation",
+      "score": 35,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "SchoolAI builds an AI platform that empowers teachers",
+      "url": "https://openai.com/index/schoolai",
+      "score": 34,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation",
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Introducing Triton: Open-source GPU programming for neural networks",
+      "url": "https://openai.com/index/triton",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "Sora 2 is here",
+      "url": "https://openai.com/index/sora-2",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "multimodal"
+      ]
+    },
+    {
+      "title": "SafetyKit scales risk agents with OpenAI’s most capable models",
+      "url": "https://openai.com/index/safetykit",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Roboschool",
+      "url": "https://openai.com/index/roboschool",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "title": "Retell uses OpenAI models to help power 100M monthly calls",
+      "url": "https://openai.com/index/retell-ai",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Access OpenAI models and Codex through your Oracle cloud commitment",
+      "url": "https://openai.com/index/openai-on-oracle-cloud",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "OpenAI for Healthcare",
+      "url": "https://openai.com/index/openai-for-healthcare",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Automating customer support agents",
+      "url": "https://openai.com/index/mavenagi",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Introducing IndQA",
+      "url": "https://openai.com/index/introducing-indqa",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Introducing gpt-oss-safeguard",
+      "url": "https://openai.com/index/introducing-gpt-oss-safeguard",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Introducing GPT-5.4",
+      "url": "https://openai.com/index/introducing-gpt-5-4",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "Introducing GPT-5.3-Codex-Spark",
+      "url": "https://openai.com/index/introducing-gpt-5-3-codex-spark",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "Introducing data residency in Asia",
+      "url": "https://openai.com/index/introducing-data-residency-in-asia",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Introducing 4o Image Generation",
+      "url": "https://openai.com/index/introducing-4o-image-generation",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Inside OpenAI’s in-house data agent",
+      "url": "https://openai.com/index/inside-our-in-house-data-agent",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Introducing GPT-4.1 in the API",
+      "url": "https://openai.com/index/gpt-4-1",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "Evaluating AI’s ability to perform scientific research tasks",
+      "url": "https://openai.com/index/frontierscience",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Evolving OpenAI’s structure",
+      "url": "https://openai.com/index/evolving-our-structure",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Evaluating chain-of-thought monitorability",
+      "url": "https://openai.com/index/evaluating-chain-of-thought-monitorability",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Accenture and OpenAI accelerate enterprise AI success",
+      "url": "https://openai.com/index/accenture-partnership",
+      "score": 32,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms",
+      "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and SoftBank Group partner with SB Energy",
+      "url": "https://openai.com/index/stargate-sb-energy-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "AI in South Korea—OpenAI’s Economic Blueprint",
+      "url": "https://openai.com/index/south-korea-economic-blueprint",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT",
+      "url": "https://openai.com/index/retiring-gpt-4o-and-older-models",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Red Teaming Network",
+      "url": "https://openai.com/index/red-teaming-network",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Partnering with Axios expands OpenAI’s work with the news industry",
+      "url": "https://openai.com/index/partnering-with-axios-expands-openai-work-with-the-news-industry",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Scholars 2021: Final projects",
+      "url": "https://openai.com/index/openai-scholars-2021-final-projects",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Scholars",
+      "url": "https://openai.com/index/openai-scholars",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Residency",
+      "url": "https://openai.com/index/openai-residency",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI partners with Schibsted Media Group",
+      "url": "https://openai.com/index/openai-partners-with-schibsted-media-group",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI launches DeployCo to help businesses build around intelligence",
+      "url": "https://openai.com/index/openai-launches-the-deployment-company",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Announcing OpenAI Grove Cohort 2",
+      "url": "https://openai.com/index/openai-grove",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Launching our first OpenAI Certifications courses",
+      "url": "https://openai.com/index/openai-certificate-courses",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Baselines: DQN",
+      "url": "https://openai.com/index/openai-baselines-dqn",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI announces new members to board of directors",
+      "url": "https://openai.com/index/openai-announces-new-members-to-board-of-directors",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI announces leadership transition",
+      "url": "https://openai.com/index/openai-announces-leadership-transition",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Reddit Partnership",
+      "url": "https://openai.com/index/openai-and-reddit-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Microsoft extend partnership",
+      "url": "https://openai.com/index/openai-and-microsoft-extend-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Los Alamos National Laboratory announce research partnership",
+      "url": "https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Guardian Media Group launch content partnership",
+      "url": "https://openai.com/index/openai-and-guardian-media-group-launch-content-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Future partner on specialist content",
+      "url": "https://openai.com/index/openai-and-future-partner-on-specialist-content",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain",
+      "url": "https://openai.com/index/openai-and-foxconn-collaborate",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators",
+      "url": "https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "AMD and OpenAI announce strategic partnership to deploy 6 gigawatts of AMD GPUs",
+      "url": "https://openai.com/index/openai-amd-strategic-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI acquires TBPN",
+      "url": "https://openai.com/index/openai-acquires-tbpn",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI acquires Software Applications Incorporated, maker of Sky",
+      "url": "https://openai.com/index/openai-acquires-software-applications-incorporated",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI acquires Global Illumination",
+      "url": "https://openai.com/index/openai-acquires-global-illumination",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing OpenAI Academy for News Organizations",
+      "url": "https://openai.com/index/openai-academy-for-news-organizations",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI o1 and new tools for developers",
+      "url": "https://openai.com/index/o1-and-new-tools-for-developers",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Nubank elevates customer experiences with OpenAI",
+      "url": "https://openai.com/index/nubank",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI announces nonprofit commission advisors",
+      "url": "https://openai.com/index/nonprofit-commission-advisors",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Microscope",
+      "url": "https://openai.com/index/microscope",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI leadership team update",
+      "url": "https://openai.com/index/leadership-team-update",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Ilya Sutskever to leave OpenAI, Jakub Pachocki announced as Chief Scientist",
+      "url": "https://openai.com/index/jakub-pachocki-announced-as-chief-scientist",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing OpenAI o3 and o4-mini",
+      "url": "https://openai.com/index/introducing-o3-and-o4-mini",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Instacart and OpenAI partner on AI shopping experiences",
+      "url": "https://openai.com/index/instacart-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Hearst Content Partnership",
+      "url": "https://openai.com/index/hearst",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Grab and OpenAI bring practical AI skills to Southeast Asia",
+      "url": "https://openai.com/index/grab-openai-ai-skills-southeast-asia",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building more with GPT-5.1-Codex-Max",
+      "url": "https://openai.com/index/gpt-5-1-codex-max",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "agentic",
+        "reasoning",
+        "coding"
+      ]
+    },
+    {
+      "title": "OpenAI and GEDI partner for Italian news content",
+      "url": "https://openai.com/index/gedi",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI, Oracle, and SoftBank expand Stargate with five new AI datacenter sites",
+      "url": "https://openai.com/index/five-new-stargate-sites",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Codex and Figma launch seamless code-to-design experience",
+      "url": "https://openai.com/index/figma-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Data Partnerships",
+      "url": "https://openai.com/index/data-partnerships",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Announcing OpenAI’s Bug Bounty Program",
+      "url": "https://openai.com/index/bug-bounty-program",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "BBVA and OpenAI collaborate to transform global banking",
+      "url": "https://openai.com/index/bbva-collaboration-expansion",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "AWS and OpenAI announce multi-year strategic partnership",
+      "url": "https://openai.com/index/aws-and-openai-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Announcing OpenAI DevDay 2025",
+      "url": "https://openai.com/index/announcing-devday-2025",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Amazon announce strategic partnership",
+      "url": "https://openai.com/index/amazon-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Greek Government launch ‘OpenAI for Greece’",
+      "url": "https://openai.com/global-affairs/openai-for-greece",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "SAP and OpenAI partner to launch sovereign ‘OpenAI for Germany’",
+      "url": "https://openai.com/global-affairs/openai-for-germany",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and UK Government announce strategic partnership to deliver AI-driven growth",
+      "url": "https://openai.com/global-affairs/openai-and-uk-government-partnership",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI’s new economic analysis",
+      "url": "https://openai.com/global-affairs/new-economic-analysis",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Announcing the OpenAI Learning Accelerator",
+      "url": "https://openai.com/global-affairs/learning-accelerator",
+      "score": 30,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Inside Mirakl's agentic commerce vision",
+      "url": "https://openai.com/index/mirakl",
+      "score": 29,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "url": "https://openai.com/index/buy-it-in-chatgpt",
+      "score": 29,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Best practices for deploying language models",
+      "url": "https://openai.com/index/best-practices-for-deploying-language-models",
+      "score": 28,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai",
+        "cohere"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Strengthening America’s AI leadership with the U.S. National Laboratories",
+      "url": "https://openai.com/index/strengthening-americas-ai-leadership-with-the-us-national-laboratories",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Solving Rubik’s Cube with a robot hand",
+      "url": "https://openai.com/index/solving-rubiks-cube",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "title": "How We Used Codex to Ship Sora for Android in 28 Days",
+      "url": "https://openai.com/index/shipping-sora-for-android-with-codex",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "Surging developer productivity with custom GPTs",
+      "url": "https://openai.com/index/paf",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "New compliance and administrative tools for ChatGPT Enterprise",
+      "url": "https://openai.com/index/new-tools-for-chatgpt-enterprise",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Moving AI governance forward",
+      "url": "https://openai.com/index/moving-ai-governance-forward",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "More ways to work with your team and tools in ChatGPT",
+      "url": "https://openai.com/index/more-ways-to-work-with-your-team",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Continuously hardening ChatGPT Atlas against prompt injection",
+      "url": "https://openai.com/index/hardening-atlas-against-prompt-injection",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Addendum to GPT-4o System Card: 4o image generation",
+      "url": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "multimodal"
+      ]
+    },
+    {
+      "title": "GPT-4",
+      "url": "https://openai.com/index/gpt-4-research",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "multimodal"
+      ]
+    },
+    {
+      "title": "From model to agent: Equipping the Responses API with a computer environment",
+      "url": "https://openai.com/index/equip-responses-api-computer-environment",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Building an autonomous financial analyst with o1 and o3-mini",
+      "url": "https://openai.com/index/endex",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Designing AI agents to resist prompt injection",
+      "url": "https://openai.com/index/designing-agents-to-resist-prompt-injection",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "How Descript engineers multilingual video dubbing at scale",
+      "url": "https://openai.com/index/descript",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Consensus accelerates research with GPT-5 and Responses API",
+      "url": "https://openai.com/index/consensus",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "ChatGPT agent System Card",
+      "url": "https://openai.com/index/chatgpt-agent-system-card",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Building more helpful ChatGPT experiences for everyone",
+      "url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "How we built OWL, the new architecture behind our ChatGPT-based browser, Atlas",
+      "url": "https://openai.com/index/building-chatgpt-atlas",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Creating agent and human collaboration with GPT 4o",
+      "url": "https://openai.com/index/altera",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Keeping your data safe when an AI agent clicks a link",
+      "url": "https://openai.com/index/ai-agent-link-safety",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "New in ChatGPT for Business: April 2025",
+      "url": "https://openai.com/business/learn/new-in-chatgpt-for-business-april-updates-2025",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [
+        "multimodal"
+      ]
+    },
+    {
+      "title": "OpenAI o1 Contributions",
+      "url": "https://openai.com/openai-o1-contributions",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Why OpenAI’s structure must evolve to advance our mission",
+      "url": "https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing Whisper",
+      "url": "https://openai.com/index/whisper",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Wayfair boosts catalog accuracy and support speed with OpenAI",
+      "url": "https://openai.com/index/wayfair",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Using GPT-4 for content moderation",
+      "url": "https://openai.com/index/using-gpt-4-for-content-moderation",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Working with US CAISI and UK AISI to build more secure AI systems",
+      "url": "https://openai.com/index/us-caisi-uk-aisi-ai-update",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Driving scalable growth with OpenAI o3, GPT-4.1, and CUA",
+      "url": "https://openai.com/index/unify",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Understanding AI and learning outcomes",
+      "url": "https://openai.com/index/understanding-ai-and-learning-outcomes",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Two years of OpenAI Academy",
+      "url": "https://openai.com/index/two-years-of-openai-academy",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing Trusted Access for Cyber",
+      "url": "https://openai.com/index/trusted-access-for-cyber",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "TRUSTBANK uses AI agents to personalize Furusato Nozei gifts",
+      "url": "https://openai.com/index/trustbank",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption",
+      "url": "https://openai.com/index/thrive-holdings",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The next chapter for UK sovereign AI",
+      "url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Funding grants for new research into AI and teen development",
+      "url": "https://openai.com/index/teen-development-research-grants",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Target team up on new AI-powered experiences",
+      "url": "https://openai.com/index/target-partnership",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Supporting nonprofit and community innovation",
+      "url": "https://openai.com/index/supporting-nonprofit-and-community-innovation",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Reimagining the email experience with AI",
+      "url": "https://openai.com/index/superhuman",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Strengthening the U.S. AI supply chain through domestic manufacturing",
+      "url": "https://openai.com/index/strengthening-the-us-ai-supply-chain",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Statement on OpenAI’s Nonprofit and PBC",
+      "url": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Stargate advances with 4.5 GW partnership with Oracle",
+      "url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Spring Update",
+      "url": "https://openai.com/index/spring-update",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Sora first impressions",
+      "url": "https://openai.com/index/sora-first-impressions",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Sora 2 System Card",
+      "url": "https://openai.com/index/sora-2-system-card",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Some considerations on learning to explore via meta-reinforcement learning",
+      "url": "https://openai.com/index/some-considerations-on-learning-to-explore-via-meta-reinforcement-learning",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "meta"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Snowflake and OpenAI partner to bring frontier intelligence to enterprise data",
+      "url": "https://openai.com/index/snowflake-partnership",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "ServiceNow powers actionable enterprise AI with OpenAI",
+      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Scaling social science research",
+      "url": "https://openai.com/index/scaling-social-science-research",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Scaling security with responsible disclosure",
+      "url": "https://openai.com/index/scaling-coordinated-vulnerability-disclosure",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Scaling AI for everyone",
+      "url": "https://openai.com/index/scaling-ai-for-everyone",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Samsung and SK join OpenAI’s Stargate initiative to advance global AI infrastructure",
+      "url": "https://openai.com/index/samsung-and-sk-join-stargate",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Sam Altman returns as CEO, OpenAI has a new initial board",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Rox goes “all in” on OpenAI",
+      "url": "https://openai.com/index/rox",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Using OpenAI o1 for financial analysis",
+      "url": "https://openai.com/index/rogo",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
+      "url": "https://openai.com/index/ringg",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Reptile: A scalable meta-learning algorithm",
+      "url": "https://openai.com/index/reptile",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "meta"
+      ],
+      "topics": []
+    },
+    {
+      "title": "PVH reimagines the future of fashion with OpenAI",
+      "url": "https://openai.com/index/pvh-future-of-fashion",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Providing ChatGPT to the Entire U.S. Federal Workforce",
+      "url": "https://openai.com/index/providing-chatgpt-to-the-entire-us-federal-workforce",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Pollo AI turns creative ideas into campaigns with OpenAI",
+      "url": "https://openai.com/index/pollo-ai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Announcing the initial People-First AI Fund grantees",
+      "url": "https://openai.com/index/people-first-ai-fund-grantees",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Resolving digital threats 100x faster with OpenAI",
+      "url": "https://openai.com/index/outtake",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Organizational update from OpenAI",
+      "url": "https://openai.com/index/organizational-update",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI welcomes Sarah Friar (CFO) and Kevin Weil (CPO)",
+      "url": "https://openai.com/index/openai-welcomes-cfo-cpo",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI to acquire Ona",
+      "url": "https://openai.com/index/openai-to-acquire-ona",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI technical goals",
+      "url": "https://openai.com/index/openai-technical-goals",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI supporters",
+      "url": "https://openai.com/index/openai-supporters",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Improving support with every interaction at OpenAI",
+      "url": "https://openai.com/index/openai-support-model",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Scholars 2020: Applications open",
+      "url": "https://openai.com/index/openai-scholars-2020",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Scholars 2019: Meet our Scholars",
+      "url": "https://openai.com/index/openai-scholars-2019-meet-our-scholars",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI safety practices",
+      "url": "https://openai.com/index/openai-safety-update",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Empowering teams to unlock insights faster at OpenAI",
+      "url": "https://openai.com/index/openai-research-assistant",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI standardizes on PyTorch",
+      "url": "https://openai.com/index/openai-pytorch",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Pioneers Program",
+      "url": "https://openai.com/index/openai-pioneers-program",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI partners with Scale to provide support for enterprises fine-tuning models",
+      "url": "https://openai.com/index/openai-partners-with-scale-to-provide-support-for-enterprises-fine-tuning-models",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI o3-mini",
+      "url": "https://openai.com/index/openai-o3-mini",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI o1 System Card",
+      "url": "https://openai.com/index/openai-o1-system-card",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+      "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI LP",
+      "url": "https://openai.com/index/openai-lp",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI licenses GPT-3 technology to Microsoft",
+      "url": "https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Converting inbound leads into customers at OpenAI",
+      "url": "https://openai.com/index/openai-inbound-sales-assistant",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI hackathon",
+      "url": "https://openai.com/index/openai-hackathon",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Gym Beta",
+      "url": "https://openai.com/index/openai-gym-beta",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Driving sales productivity and customer success at OpenAI",
+      "url": "https://openai.com/index/openai-gtm-assistant",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Five Finals",
+      "url": "https://openai.com/index/openai-five-finals",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Five Benchmark: Results",
+      "url": "https://openai.com/index/openai-five-benchmark-results",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Fellows Winter 2019 & Interns Summer 2019",
+      "url": "https://openai.com/index/openai-fellows-interns-2019",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Fellows Fall 2018: Final projects",
+      "url": "https://openai.com/index/openai-fellows-fall-2018",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI extends cyber access to Ukraine for civilian defense",
+      "url": "https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI en France",
+      "url": "https://openai.com/index/openai-en-france",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and Elon Musk",
+      "url": "https://openai.com/index/openai-elon-musk",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Deutschland",
+      "url": "https://openai.com/index/openai-deutschland",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Cybersecurity Grant Program",
+      "url": "https://openai.com/index/openai-cybersecurity-grant-program",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Turning contracts into searchable data at OpenAI",
+      "url": "https://openai.com/index/openai-contract-data-agent",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Codex",
+      "url": "https://openai.com/index/openai-codex",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Campus Network: Student club interest form",
+      "url": "https://openai.com/index/openai-campus-network-student-club-interest-form",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Board Forms Safety and Security Committee",
+      "url": "https://openai.com/index/openai-board-forms-safety-and-security-committee",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Proximal Policy Optimization",
+      "url": "https://openai.com/index/openai-baselines-ppo",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Baselines: ACKTR & A2C",
+      "url": "https://openai.com/index/openai-baselines-acktr-a2c",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI appoints Retired U.S. Army General Paul M. Nakasone to Board of Directors",
+      "url": "https://openai.com/index/openai-appoints-retired-us-army-general",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI API",
+      "url": "https://openai.com/index/openai-api",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and the CSU system bring AI to 500,000 students & faculty",
+      "url": "https://openai.com/index/openai-and-the-csu-system",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and journalism",
+      "url": "https://openai.com/index/openai-and-journalism",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "On first-order meta-learning algorithms",
+      "url": "https://openai.com/index/on-first-order-meta-learning-algorithms",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "meta"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Addendum to OpenAI o3 and o4-mini system card: OpenAI o3 Operator",
+      "url": "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI o3-mini System Card",
+      "url": "https://openai.com/index/o3-mini-system-card",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Answering quantum physics questions with OpenAI o1",
+      "url": "https://openai.com/index/o1-quantum-physics",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Decoding genetics with OpenAI o1",
+      "url": "https://openai.com/index/o1-genetics",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Statement from the OpenAI Board of Directors on the Nonprofit Commission Report",
+      "url": "https://openai.com/index/nonprofit-commission-report",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "New commission to provide insight as OpenAI builds the world’s best-equipped nonprofit",
+      "url": "https://openai.com/index/nonprofit-commission-guidance",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "A landmark multi-year global partnership with News Corp",
+      "url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "New ways to learn math and science in ChatGPT",
+      "url": "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "New models and developer products announced at DevDay",
+      "url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing ChatGPT Images and GPT‑Image‑1.5",
+      "url": "https://openai.com/index/new-chatgpt-images-is-here",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "New and improved content moderation tooling",
+      "url": "https://openai.com/index/new-and-improved-content-moderation-tooling",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Mixpanel security incident: what OpenAI users need to know",
+      "url": "https://openai.com/index/mixpanel-incident",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing Verdi, an AI dev platform powered by GPT-4o",
+      "url": "https://openai.com/index/mercado-libre",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "New funding to build towards AGI",
+      "url": "https://openai.com/index/march-funding-updates",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Driving growth and ‘WOW’ moments with OpenAI",
+      "url": "https://openai.com/index/ly-corporation",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "From data to decisions: how LSEG is scaling trusted AI",
+      "url": "https://openai.com/index/lseg",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Lowe’s answers millions of home improvement questions with OpenAI",
+      "url": "https://openai.com/index/lowes",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI and the Lenfest Institute AI Collaborative and Fellowship program",
+      "url": "https://openai.com/index/lenfest-institute",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI Expands Leadership with Fidji Simo",
+      "url": "https://openai.com/index/leadership-expansion-with-fidji-simo",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Launching Sora responsibly",
+      "url": "https://openai.com/index/launching-sora-responsibly",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Language models can explain neurons in language models",
+      "url": "https://openai.com/index/language-models-can-explain-neurons-in-language-models",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Invideo AI uses OpenAI models to create videos 10x faster",
+      "url": "https://openai.com/index/invideo-ai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing vision to the fine-tuning API",
+      "url": "https://openai.com/index/introducing-vision-to-the-fine-tuning-api",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing the ChatGPT app for iOS",
+      "url": "https://openai.com/index/introducing-the-chatgpt-app-for-ios",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing text and code embeddings",
+      "url": "https://openai.com/index/introducing-text-and-code-embeddings",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing Stargate Norway",
+      "url": "https://openai.com/index/introducing-stargate-norway",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing parental controls",
+      "url": "https://openai.com/index/introducing-parental-controls",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing NextGenAI",
+      "url": "https://openai.com/index/introducing-nextgenai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing Lockdown Mode and Elevated Risk labels in ChatGPT",
+      "url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing improvements to the fine-tuning API and expanding our custom models program",
+      "url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing GPTs",
+      "url": "https://openai.com/index/introducing-gpts",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing GPT-Live",
+      "url": "https://openai.com/index/introducing-gpt-live",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing EVMbench",
+      "url": "https://openai.com/index/introducing-evmbench",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing ChatGPT Wallet",
+      "url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing ChatGPT Go, now available worldwide",
+      "url": "https://openai.com/index/introducing-chatgpt-go",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing ChatGPT Atlas, the browser with ChatGPT built in",
+      "url": "https://openai.com/index/introducing-chatgpt-atlas",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing ChatGPT and Whisper APIs",
+      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing canvas, a new way to write and code with ChatGPT.",
+      "url": "https://openai.com/index/introducing-canvas",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing apps in ChatGPT and the new Apps SDK",
+      "url": "https://openai.com/index/introducing-apps-in-chatgpt",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Delivering contextual job matching for millions with OpenAI",
+      "url": "https://openai.com/index/indeed",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How OpenAI is approaching 2024 worldwide elections",
+      "url": "https://openai.com/index/how-openai-is-approaching-2024-worldwide-elections",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Horizon 1000: Advancing AI for primary healthcare",
+      "url": "https://openai.com/index/horizon-1000",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Hello GPT-4o",
+      "url": "https://openai.com/index/hello-gpt-4o",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Report from the OpenAI hackathon",
+      "url": "https://openai.com/index/hackathon-follow-up",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing group chats in ChatGPT",
+      "url": "https://openai.com/index/group-chats-in-chatgpt",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing GPT-4o and more tools to ChatGPT free users",
+      "url": "https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI GPT-4.5 System Card",
+      "url": "https://openai.com/index/gpt-4-5-system-card",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Global news partnerships: Le Monde and Prisa Media",
+      "url": "https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Genmab launches “AI Everywhere”",
+      "url": "https://openai.com/index/genmab",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Measuring the performance of our models on real-world tasks",
+      "url": "https://openai.com/index/gdpval",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI named Emerging Leader in Generative AI",
+      "url": "https://openai.com/index/gartner-2025-emerging-leader",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Frontier Model Forum updates",
+      "url": "https://openai.com/index/frontier-model-forum-updates",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Accelerating engineering cycles 20% with OpenAI",
+      "url": "https://openai.com/index/factory",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Expanding economic opportunity with AI",
+      "url": "https://openai.com/index/expanding-economic-opportunity-with-ai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Enhancing news in ChatGPT with The Atlantic",
+      "url": "https://openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Elon Musk wanted an OpenAI for-profit",
+      "url": "https://openai.com/index/elon-musk-wanted-an-openai-for-profit",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing Edu for Countries",
+      "url": "https://openai.com/index/edu-for-countries",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Economic impacts research at OpenAI",
+      "url": "https://openai.com/index/economic-impacts",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora",
+      "url": "https://openai.com/index/disney-sora-agreement",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Democratic inputs to AI",
+      "url": "https://openai.com/index/democratic-inputs-to-ai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "DALL·E 3 is now available in ChatGPT Plus and Enterprise",
+      "url": "https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI appoints Dali Rajic as Chief Revenue Officer",
+      "url": "https://openai.com/index/dali-rajic-chief-revenue-officer",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The court rejects Elon’s latest attempt to slow OpenAI down",
+      "url": "https://openai.com/index/court-rejects-elon",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Joint Statement from OpenAI and Microsoft",
+      "url": "https://openai.com/index/continuing-microsoft-partnership",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI partners with Condé Nast",
+      "url": "https://openai.com/index/conde-nast",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Commonwealth Bank of Australia builds AI fluency at scale",
+      "url": "https://openai.com/index/commonwealth-bank-of-australia",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Powering next generation applications with OpenAI Codex",
+      "url": "https://openai.com/index/codex-apps",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Cisco and OpenAI redefine enterprise engineering with Codex",
+      "url": "https://openai.com/index/cisco",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI’s commitment to child safety: adopting safety by design principles",
+      "url": "https://openai.com/index/child-safety-adopting-sbd-principles",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing study mode in ChatGPT",
+      "url": "https://openai.com/index/chatgpt-study-mode",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing shopping research in ChatGPT",
+      "url": "https://openai.com/index/chatgpt-shopping-research",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing ChatGPT for Excel and new financial data integrations",
+      "url": "https://openai.com/index/chatgpt-for-excel",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI partners with Cerebras",
+      "url": "https://openai.com/index/cerebras-partnership",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building OpenAI with OpenAI",
+      "url": "https://openai.com/index/building-openai-with-openai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Bringing ChatGPT to GenAI.mil",
+      "url": "https://openai.com/index/bringing-chatgpt-to-genaimil",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Personalizing travel at scale with OpenAI",
+      "url": "https://openai.com/index/booking-com",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "BNY builds “AI for everyone, everywhere” with OpenAI",
+      "url": "https://openai.com/index/bny",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Block-sparse GPU kernels",
+      "url": "https://openai.com/index/block-sparse-gpu-kernels",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Bertelsmann powers creativity and productivity with OpenAI",
+      "url": "https://openai.com/index/bertelsmann-powers-creativity-and-productivity-with-openai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Scaling accounting capacity with OpenAI",
+      "url": "https://openai.com/index/basis",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing the Australian Youth Safety Blueprint",
+      "url": "https://openai.com/index/australian-youth-safety-blueprint",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Our approach to data and AI",
+      "url": "https://openai.com/index/approach-to-data-and-ai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "API Partnership with Stack Overflow",
+      "url": "https://openai.com/index/api-partnership-with-stack-overflow",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI’s API now available with no waitlist",
+      "url": "https://openai.com/index/api-no-waitlist",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Join us for OpenAI’s first developer conference on November 6 in San Francisco",
+      "url": "https://openai.com/index/announcing-openai-devday",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
+      "url": "https://openai.com/index/airbnb-gpt-6-astra",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Adebayo Ogunlesi joins OpenAI’s Board of Directors",
+      "url": "https://openai.com/index/adebayo-ogunlesi-joins-openais-board-of-directors",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Early experiments in accelerating science with GPT-5",
+      "url": "https://openai.com/index/accelerating-science-gpt-5",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Measuring AI’s capability to accelerate biological research",
+      "url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "A Content and Product Partnership with Vox Media",
+      "url": "https://openai.com/index/a-content-and-product-partnership-with-vox-media",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "A $50 million fund to build with communities",
+      "url": "https://openai.com/index/50-million-fund-to-build-with-communities",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The Washington Post partners with OpenAI on search content",
+      "url": "https://openai.com/global-affairs/the-washington-post-partners-with-openai",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI’s response to the Department of Energy on AI infrastructure",
+      "url": "https://openai.com/global-affairs/response-to-department-of-energy",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI’s EU Economic Blueprint",
+      "url": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "OpenAI nonprofit jam",
+      "url": "https://openai.com/global-affairs/openai-nonprofit-jam",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing AI stories: daily benefits shine a light on bigger opportunities",
+      "url": "https://openai.com/global-affairs/ai-stories-daily-benefits-bigger-opportunities",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Working with 400,000 teachers to shape the future of AI in schools",
+      "url": "https://openai.com/global-affairs/aft",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Accelerating AI adoption in Europe",
+      "url": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Introducing deep research",
+      "url": "https://openai.com/index/introducing-deep-research",
+      "score": 22,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "agentic",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Introducing GPT-5.1 for developers",
+      "url": "https://openai.com/index/gpt-5-1-for-developers",
+      "score": 22,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "reasoning",
+        "coding"
+      ]
+    },
+    {
+      "title": "How ChatGPT adoption broadened in early 2026",
+      "url": "https://openai.com/signals/research/2026q1-update",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Zenken boosts a lean sales team with ChatGPT Enterprise",
+      "url": "https://openai.com/index/zenken",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Making education data accessible",
+      "url": "https://openai.com/index/zelma",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Creating websites in minutes with AI Website Builder",
+      "url": "https://openai.com/index/wix",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Why language models hallucinate",
+      "url": "https://openai.com/index/why-language-models-hallucinate",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Delivering LLM-powered health solutions",
+      "url": "https://openai.com/index/whoop",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Accurately analyzing large scale qualitative data",
+      "url": "https://openai.com/index/viable",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "VfL Wolfsburg turns ChatGPT into a club-wide capability",
+      "url": "https://openai.com/index/vfl-wolfsburg",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Deepening our collaboration with the U.S. Department of Energy",
+      "url": "https://openai.com/index/us-department-of-energy-collaboration",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Updating our Model Spec with teen protections",
+      "url": "https://openai.com/index/updating-model-spec-with-teen-protections",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "An update on our mental health-related work",
+      "url": "https://openai.com/index/update-on-mental-health-related-work",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Understanding neural networks through sparse circuits",
+      "url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Evolving online forms into dynamic data",
+      "url": "https://openai.com/index/typeform",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The state of enterprise AI",
+      "url": "https://openai.com/index/the-state-of-enterprise-ai-2025-report",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The power of continuous learning",
+      "url": "https://openai.com/index/the-power-of-continuous-learning",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The International 2018: Results",
+      "url": "https://openai.com/index/the-international-2018-results",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Testing ads in ChatGPT",
+      "url": "https://openai.com/index/testing-ads-in-chatgpt",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Ten years",
+      "url": "https://openai.com/index/ten-years",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Creating nail art with ChatGPT",
+      "url": "https://openai.com/index/ten-tiny-canvases",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Teen safety, freedom, and privacy",
+      "url": "https://openai.com/index/teen-safety-freedom-and-privacy",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Team update",
+      "url": "https://openai.com/index/team-update-january",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Teaching with AI",
+      "url": "https://openai.com/index/teaching-with-ai",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Taisei Corporation shapes the next generation of talent with AI",
+      "url": "https://openai.com/index/taisei",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Sycophancy in GPT-4o: what happened and what we’re doing about it",
+      "url": "https://openai.com/index/sycophancy-in-gpt-4o",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Increasing accuracy of pediatric visit notes",
+      "url": "https://openai.com/index/summer-health",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Stripe",
+      "url": "https://openai.com/index/stripe",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Strengthening our safety ecosystem with external testing",
+      "url": "https://openai.com/index/strengthening-safety-with-external-testing",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Strengthening cyber resilience as AI capabilities advance",
+      "url": "https://openai.com/index/strengthening-cyber-resilience",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Strengthening ChatGPT’s responses in sensitive conversations",
+      "url": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Steuerrecht.com delivers client-ready legal analysis with ChatGPT",
+      "url": "https://openai.com/index/steuerrecht",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Minnesota’s Enterprise Translation Office uses ChatGPT to bridge language gaps",
+      "url": "https://openai.com/index/state-of-minnesota",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Start using ChatGPT instantly",
+      "url": "https://openai.com/index/start-using-chatgpt-instantly",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "STADLER reshapes knowledge work at a 230-year-old company",
+      "url": "https://openai.com/index/stadler",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Spinning Up in Deep RL: Workshop review",
+      "url": "https://openai.com/index/spinning-up-in-deep-rl-workshop-review",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Vallée Duhamel & Sora",
+      "url": "https://openai.com/index/sora-vallee-duhamel",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Minne Atairu & Sora",
+      "url": "https://openai.com/index/sora-minne-atairu",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Animator Lyndon Barrois creates new worlds with Sora",
+      "url": "https://openai.com/index/sora-lyndon-barrois",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The Sora feed philosophy",
+      "url": "https://openai.com/index/sora-feed-philosophy",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Helping 1,000 small businesses build with AI",
+      "url": "https://openai.com/index/small-business-ai-jam",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Security on the path to AGI",
+      "url": "https://openai.com/index/security-on-the-path-to-agi",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Securing our frontier model training environment",
+      "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How Scania accelerates work with AI across its global workforce",
+      "url": "https://openai.com/index/scania",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Scaling PostgreSQL to power 800 million ChatGPT users",
+      "url": "https://openai.com/index/scaling-postgresql",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The San Antonio Spurs use ChatGPT to scale impact on and off the court",
+      "url": "https://openai.com/index/san-antonio-spurs",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Sam Altman’s remarks at the United Nations Security Council",
+      "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Enterprise-ready trust and safety",
+      "url": "https://openai.com/index/salesforce",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building AI-powered apps for business",
+      "url": "https://openai.com/index/retool",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How we’re responding to The New York Times’ data demands in order to protect user privacy",
+      "url": "https://openai.com/index/response-to-nyt-data-demands",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Requests for Research 2.0",
+      "url": "https://openai.com/index/requests-for-research-2",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Understanding prompt injections: a frontier security challenge",
+      "url": "https://openai.com/index/prompt-injections",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Promega’s top-down adoption of ChatGPT accelerates manufacturing, sales, and marketing",
+      "url": "https://openai.com/index/promega",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "PRC-linked influence operations are targeting AI debates in the US",
+      "url": "https://openai.com/index/prc-linked-influence-operations-ai-debates",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Inside Praktika's conversational approach to language learning",
+      "url": "https://openai.com/index/praktika",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How Podium is arming 10,000+ SMBs with AI agents",
+      "url": "https://openai.com/index/podium",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Plex Coffee delivers fast, personal service with ChatGPT",
+      "url": "https://openai.com/index/plex-coffee",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How Philips is scaling AI literacy across 70,000 employees",
+      "url": "https://openai.com/index/philips",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "A People-First AI Fund: $50M to support nonprofits",
+      "url": "https://openai.com/index/people-first-ai-fund",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Using AI to improve patient access to clinical trials",
+      "url": "https://openai.com/index/paradigm",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Our principles",
+      "url": "https://openai.com/index/our-principles",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Making AI work for everyone, everywhere: our approach to localization",
+      "url": "https://openai.com/index/our-approach-to-localization",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Our approach to age prediction",
+      "url": "https://openai.com/index/our-approach-to-age-prediction",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Our approach to advertising and expanding access to ChatGPT",
+      "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Our agreement with the Department of War",
+      "url": "https://openai.com/index/our-agreement-with-the-department-of-war",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How Oracle turns days of work into minutes with ChatGPT and Codex",
+      "url": "https://openai.com/index/oracle",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "What we’re optimizing ChatGPT for",
+      "url": "https://openai.com/index/optimizing-chatgpt",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Operator System Card",
+      "url": "https://openai.com/index/operator-system-card",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "One in a million: celebrating the customers shaping AI’s future",
+      "url": "https://openai.com/index/one-in-a-million-customers",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "New ways to manage your data in ChatGPT",
+      "url": "https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "GPT-5.2 derives a new result in theoretical physics",
+      "url": "https://openai.com/index/new-result-theoretical-physics",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Neuro drives national retail wins with ChatGPT Business",
+      "url": "https://openai.com/index/neurogum",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building a custom math tutor powered by ChatGPT",
+      "url": "https://openai.com/index/my-dog-the-math-tutor",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Mixi reimagines communication with ChatGPT",
+      "url": "https://openai.com/index/mixi",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Supporting sellers with enhanced product listings",
+      "url": "https://openai.com/index/mercari",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Memory and new controls for ChatGPT",
+      "url": "https://openai.com/index/memory-and-new-controls-for-chatgpt",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Measuring Goodhart’s law",
+      "url": "https://openai.com/index/measuring-goodharts-law",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Bringing the magic of AI to Mattel’s iconic brands",
+      "url": "https://openai.com/index/mattels-iconic-brands",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Sparking a more productive company with ChatGPT Enterprise",
+      "url": "https://openai.com/index/match-group",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "March 20 ChatGPT outage: Here’s what happened",
+      "url": "https://openai.com/index/march-20-chatgpt-outage",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Improving health literacy and patient well-being",
+      "url": "https://openai.com/index/lifespan",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Learning to communicate",
+      "url": "https://openai.com/index/learning-to-communicate",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Learning from human preferences",
+      "url": "https://openai.com/index/learning-from-human-preferences",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "google"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Learning Day",
+      "url": "https://openai.com/index/learning-day",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Leadership updates",
+      "url": "https://openai.com/index/leadership-updates-march-2025",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Powering virtual education for the classroom",
+      "url": "https://openai.com/index/khan-academy",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Embedding AI into developer software",
+      "url": "https://openai.com/index/jetbrains",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Simplifying contract reviews with AI",
+      "url": "https://openai.com/index/ironclad",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Investing in Merge Labs",
+      "url": "https://openai.com/index/investing-in-merge-labs",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Work smarter with your company knowledge in ChatGPT",
+      "url": "https://openai.com/index/introducing-company-knowledge",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Improvements to data analysis in ChatGPT",
+      "url": "https://openai.com/index/improvements-to-data-analysis-in-chatgpt",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "HYGH speeds development and campaigns with ChatGPT Business",
+      "url": "https://openai.com/index/hygh",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How the voices for ChatGPT were chosen",
+      "url": "https://openai.com/index/how-the-voices-for-chatgpt-were-chosen",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How should AI systems behave, and who should decide?",
+      "url": "https://openai.com/index/how-should-ai-systems-behave",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How people are using ChatGPT",
+      "url": "https://openai.com/index/how-people-are-using-chatgpt",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How confessions can keep language models honest",
+      "url": "https://openai.com/index/how-confessions-can-keep-language-models-honest",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How agents are transforming work",
+      "url": "https://openai.com/index/how-agents-are-transforming-work",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building a data-driven, efficient culture with AI",
+      "url": "https://openai.com/index/holiday-extras",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How Higgsfield turns simple ideas into cinematic social videos",
+      "url": "https://openai.com/index/higgsfield",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "HiBob turns 2,500 GPTs into product and team growth",
+      "url": "https://openai.com/index/hibob",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Automating 90% of finance and legal work with agents",
+      "url": "https://openai.com/index/hebbia",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Saving lives with AI health coaching",
+      "url": "https://openai.com/index/healthify",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Customizing models for legal professionals",
+      "url": "https://openai.com/index/harvey",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building smarter maps with GPT-4o vision fine-tuning",
+      "url": "https://openai.com/index/grab",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Update to GPT-5 System Card: GPT-5.2",
+      "url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "From hard refusals to safe-completions: toward output-centric safety training",
+      "url": "https://openai.com/index/gpt-5-safe-completions",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "GPT-5 and the new era of work",
+      "url": "https://openai.com/index/gpt-5-new-era-of-work",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "GPT-5 lowers the cost of cell-free protein synthesis",
+      "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Advancing science and math with GPT-5.2",
+      "url": "https://openai.com/index/gpt-5-2-for-science-and-math",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "GPT-5.1: A smarter, more conversational ChatGPT",
+      "url": "https://openai.com/index/gpt-5-1",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "GPT-4o System Card",
+      "url": "https://openai.com/index/gpt-4o-system-card",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "GPT-4o mini: advancing cost-efficient intelligence",
+      "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Fine-tuning now available for GPT-4o",
+      "url": "https://openai.com/index/gpt-4o-fine-tuning",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "GPT-4 API general availability and deprecation of older models in the Completions API",
+      "url": "https://openai.com/index/gpt-4-api-general-availability",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Preserving languages for the future",
+      "url": "https://openai.com/index/government-of-iceland",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "No-code personal agents, powered by GPT-4.1 and Realtime API",
+      "url": "https://openai.com/index/genspark",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk",
+      "url": "https://openai.com/index/forecasting-misuse",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Catching halibut with ChatGPT",
+      "url": "https://openai.com/index/fishing-for-first-timers",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Finding GPT-4’s mistakes with GPT-4",
+      "url": "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Fighting the New York Times’ invasion of user privacy",
+      "url": "https://openai.com/index/fighting-nyt-user-privacy-invasion",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Extracting Concepts from GPT-4",
+      "url": "https://openai.com/index/extracting-concepts-from-gpt-4",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Extensions and limitations of the neural GPU",
+      "url": "https://openai.com/index/extensions-and-limitations-of-the-neural-gpu",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "nvidia"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Expert Council on Well-Being and AI",
+      "url": "https://openai.com/index/expert-council-on-well-being-and-ai",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Expanding Stargate to Michigan",
+      "url": "https://openai.com/index/expanding-stargate-to-michigan",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Expanding data residency access to business customers worldwide",
+      "url": "https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Evaluating fairness in ChatGPT",
+      "url": "https://openai.com/index/evaluating-fairness-in-chatgpt",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Data-driven beauty and creativity with ChatGPT",
+      "url": "https://openai.com/index/estee-lauder",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "ENEOS Materials brings ChatGPT Enterprise to manufacturing",
+      "url": "https://openai.com/index/eneos-materials",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Filling crucial language learning gaps",
+      "url": "https://openai.com/index/duolingo",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Disrupting AI-enabled “false front” operations",
+      "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Discovering the minutiae of backend systems",
+      "url": "https://openai.com/index/discovering-the-minutiae-of-backend-systems",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building agricultural database for farmers",
+      "url": "https://openai.com/index/digital-green",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Developers can now submit apps to ChatGPT",
+      "url": "https://openai.com/index/developers-can-now-submit-apps-to-chatgpt",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Bringing powerful AI to millions across Europe with Deutsche Telekom",
+      "url": "https://openai.com/index/deutsche-telekom-collaboration",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How Deutsche Telekom is rewiring telecommunications with AI",
+      "url": "https://openai.com/index/deutsche-telekom",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Detecting and reducing scheming in AI models",
+      "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Defining and evaluating political bias in LLMs",
+      "url": "https://openai.com/index/defining-and-evaluating-political-bias-in-llms",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Understanding complex trends with deep research",
+      "url": "https://openai.com/index/deep-research",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Delivering high-performance customer support",
+      "url": "https://openai.com/index/decagon",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Datadog uses Codex for system-level code review",
+      "url": "https://openai.com/index/datadog",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Advancing organizational transformation for business innovation",
+      "url": "https://openai.com/index/dai-nippon-printing",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Custom instructions for ChatGPT",
+      "url": "https://openai.com/index/custom-instructions-for-chatgpt",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "How CRED is tapping AI to deliver premium customer experiences",
+      "url": "https://openai.com/index/cred-swamy-seetharaman",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "We’re bringing the Financial Times’ world-class journalism to ChatGPT",
+      "url": "https://openai.com/index/content-partnership-with-financial-times",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Combating online child sexual exploitation & abuse",
+      "url": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Collective alignment: public input on our Model Spec",
+      "url": "https://openai.com/index/collective-alignment-aug-2025-updates",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Codex is now generally available",
+      "url": "https://openai.com/index/codex-now-generally-available",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Shipping code faster with o3, o4-mini, and GPT-4.1",
+      "url": "https://openai.com/index/coderabbit",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "CNA is transforming its newsroom with AI",
+      "url": "https://openai.com/index/cna-walter-fernandez",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Continue your ChatGPT experience beyond WhatsApp",
+      "url": "https://openai.com/index/chatgpt-whatsapp-transition",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "ChatGPT plugins",
+      "url": "https://openai.com/index/chatgpt-plugins",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Free ChatGPT for transitioning U.S. servicemembers and veterans",
+      "url": "https://openai.com/index/chatgpt-for-veterans",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "A free version of ChatGPT built for teachers",
+      "url": "https://openai.com/index/chatgpt-for-teachers",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "ChatGPT can now see, hear, and speak",
+      "url": "https://openai.com/index/chatgpt-can-now-see-hear-and-speak",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Built to benefit everyone: our plan",
+      "url": "https://openai.com/index/built-to-benefit-everyone-our-plan",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building towards age prediction",
+      "url": "https://openai.com/index/building-towards-age-prediction",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Building an early warning system for LLM-aided biological threat creation",
+      "url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Beyond rate limits: scaling access to Codex and Sora",
+      "url": "https://openai.com/index/beyond-rate-limits",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Transforming visual accessibility",
+      "url": "https://openai.com/index/be-my-eyes",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Our response to the Axios developer tool compromise",
+      "url": "https://openai.com/index/axios-developer-tool-compromise",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Personalizing education with ChatGPT",
+      "url": "https://openai.com/index/asu",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Arvind KC appointed Chief People Officer",
+      "url": "https://openai.com/index/arvind-kc-chief-people-officer",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Using GPT-4 to improve teaching and learning in Brazil",
+      "url": "https://openai.com/index/arco-education",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Model Distillation in the API",
+      "url": "https://openai.com/index/api-model-distillation",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "AI literacy resources for teens and parents",
+      "url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Ensuring AI use in education leads to opportunity",
+      "url": "https://openai.com/index/ai-education-opportunity",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Early methods for studying affective use and emotional well-being on ChatGPT",
+      "url": "https://openai.com/index/affective-use-study",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Advancing independent research on AI alignment",
+      "url": "https://openai.com/index/advancing-independent-research-ai-alignment",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Accelerating life sciences research",
+      "url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Partnering with AARP to help keep older adults safe online",
+      "url": "https://openai.com/index/aarp-partnership-older-adults-online-safety",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "A business that scales with the value of intelligence",
+      "url": "https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "1 million business customers putting AI to work",
+      "url": "https://openai.com/index/1-million-businesses-putting-ai-to-work",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Seizing the AI opportunity",
+      "url": "https://openai.com/global-affairs/seizing-the-ai-opportunity",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Intellectual freedom by design",
+      "url": "https://openai.com/global-affairs/intellectual-freedom-by-design",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The EU Code of Practice and future of AI in Europe",
+      "url": "https://openai.com/global-affairs/eu-code-of-practice",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Disrupting malicious uses of AI: October 2025",
+      "url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Argentina’s AI opportunity",
+      "url": "https://openai.com/global-affairs/argentinas-ai-opportunity",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "1,000 Scientist AI Jam Session",
+      "url": "https://openai.com/global-affairs/1000-scientist-ai-jam-session",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Stargate Infrastructure",
+      "url": "https://openai.com/form/stargate-infrastructure",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Inside GPT-5 for Work: How Businesses Use GPT-5",
+      "url": "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Blue J’s approach for scaling fast in complex, regulated domains",
+      "url": "https://openai.com/business/customer-stories/blue-j",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Using GPT-4 to deliver a new customer service standard",
+      "url": "https://openai.com/business/customer-stories/ada",
+      "score": 18,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Frontier AI regulation: Managing emerging risks to public safety",
+      "url": "https://openai.com/index/frontier-ai-regulation",
+      "score": 17,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "score": 16,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "perplexity"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Superalignment Fast Grants",
+      "url": "https://openai.com/index/superalignment-fast-grants",
+      "score": 14,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Introducing the Codex app",
+      "url": "https://openai.com/index/introducing-the-codex-app",
+      "score": 14,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "Introducing next-generation audio models in the API",
+      "url": "https://openai.com/index/introducing-our-next-generation-audio-models",
+      "score": 14,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Introducing our latest image generation model in the API",
+      "url": "https://openai.com/index/image-generation-api",
+      "score": 14,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "multimodal"
+      ]
+    },
+    {
+      "title": "gpt-oss-safeguard technical report",
+      "url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
+      "score": 14,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "gpt-oss-120b & gpt-oss-20b Model Card",
+      "url": "https://openai.com/index/gpt-oss-model-card",
+      "score": 14,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "GPT-2: 1.5B release",
+      "url": "https://openai.com/index/gpt-2-1-5b-release",
+      "score": 14,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "open_source"
+      ]
+    },
+    {
+      "title": "Faster physics in Python",
+      "url": "https://openai.com/index/faster-physics-in-python",
+      "score": 14,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "title": "DALL·E 2 pre-training mitigations",
+      "url": "https://openai.com/index/dall-e-2-pre-training-mitigations",
+      "score": 14,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "multimodal"
+      ]
+    },
+    {
+      "title": "The EU’s next chapter in AI is agentic",
+      "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
+      "score": 11,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Practices for Governing Agentic AI Systems",
+      "url": "https://openai.com/index/practices-for-governing-agentic-ai-systems",
+      "score": 11,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Multimodal neurons in artificial neural networks",
+      "url": "https://openai.com/index/multimodal-neurons",
+      "score": 11,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research",
+      "url": "https://openai.com/index/multi-goal-reinforcement-learning",
+      "score": 11,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "title": "Ingredients for robotics research",
+      "url": "https://openai.com/index/ingredients-for-robotics-research",
+      "score": 11,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "title": "Improving mathematical reasoning with process supervision",
+      "url": "https://openai.com/index/improving-mathematical-reasoning-with-process-supervision",
+      "score": 11,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Coding and design with GPT-5",
+      "url": "https://openai.com/index/gpt-5-coding-design",
+      "score": 11,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "coding"
+      ]
+    },
+    {
+      "title": "Achieving 10x growth with agentic sales prospecting",
+      "url": "https://openai.com/index/clay",
+      "score": 11,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "Detecting misbehavior in frontier reasoning models",
+      "url": "https://openai.com/index/chain-of-thought-monitoring",
+      "score": 11,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [],
+      "topics": [
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Generative modeling with sparse transformers",
+      "url": "https://openai.com/index/sparse-transformer",
+      "score": 10,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Improving language understanding with unsupervised learning",
+      "url": "https://openai.com/index/language-unsupervised",
+      "score": 10,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Deep double descent",
+      "url": "https://openai.com/index/deep-double-descent",
+      "score": 10,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Decision Models in Hugging Face",
+      "url": "https://huggingface.co/blog/decision",
+      "score": 10,
+      "fetched_at": "2026-12-22",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
+    },
     {
       "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
       "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
