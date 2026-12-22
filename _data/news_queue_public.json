@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-22T14:35:05.178373+00:00",
-  "pending_count": 1209,
+  "updated_at_utc": "2026-12-22T15:09:33.006143+00:00",
+  "pending_count": 1210,
   "pending": [
     {
       "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
@@ -1920,6 +1920,17 @@
     {
       "title": "Organizational update from OpenAI",
       "url": "https://openai.com/index/organizational-update",
+      "score": 24,
+      "fetched_at": "2026-12-22",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "score": 24,
       "fetched_at": "2026-12-22",
       "source": "OpenAI",
