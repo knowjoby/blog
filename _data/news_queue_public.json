@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-22T16:36:05.800137+00:00",
-  "pending_count": 1211,
+  "updated_at_utc": "2026-12-22T17:08:32.731171+00:00",
+  "pending_count": 1212,
   "pending": [
     {
       "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
@@ -3513,6 +3513,18 @@
       "companies": [],
       "topics": [
         "reasoning",
+        "coding"
+      ]
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "score": 19,
+      "fetched_at": "2026-12-22",
+      "source": "TechCrunch",
+      "companies": [],
+      "topics": [
+        "agentic",
         "coding"
       ]
     },
