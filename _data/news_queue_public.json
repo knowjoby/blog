@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-22T15:35:13.581656+00:00",
-  "pending_count": 1210,
+  "updated_at_utc": "2026-12-22T16:10:29.864910+00:00",
+  "pending_count": 1211,
   "pending": [
     {
       "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
@@ -1203,6 +1203,19 @@
         "cohere"
       ],
       "topics": []
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "score": 26,
+      "fetched_at": "2026-12-22",
+      "source": "TechCrunch",
+      "companies": [
+        "meta"
+      ],
+      "topics": [
+        "agentic"
+      ]
     },
     {
       "title": "Strengthening America’s AI leadership with the U.S. National Laboratories",
