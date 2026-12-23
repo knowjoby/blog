@@ -1,37 +1,5 @@
 [
   {
-    "ran_at": "2026-12-23 01:39:22 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 1,
-    "posts_created": 1,
-    "queued": 0,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 1
-      },
-      "rss": {
-        "raw": 1725,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 1
-      }
-    },
-    "posts": [
-      {
-        "title": "Mathematicians challenge OpenAI to show its receipts",
-        "file": "_posts/2026-12-22-mathematicians-challenge-openai-to-show-its-receipts.md",
-        "score": 73,
-        "tags": [
-          "openai",
-          "anthropic"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-23 02:05:22 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
@@ -1099,6 +1067,28 @@
   },
   {
     "ran_at": "2026-12-24 01:39:37 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 0,
+    "posts_created": 0,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 0
+      },
+      "rss": {
+        "raw": 1726,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 0
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-24 02:05:44 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
     "posts_created": 0,
