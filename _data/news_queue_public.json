@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-23T18:35:25.298460+00:00",
-  "pending_count": 1205,
+  "updated_at_utc": "2026-12-23T19:08:18.628277+00:00",
+  "pending_count": 1206,
   "pending": [
     {
       "title": "Meta is glasslighting me on smart glasses privacy",
@@ -109,6 +109,17 @@
       "source": "Wired",
       "companies": [
         "meta"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "score": 24,
+      "fetched_at": "2026-12-23",
+      "source": "TechCrunch",
+      "companies": [
+        "anthropic"
       ],
       "topics": []
     },
