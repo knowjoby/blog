@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-23T09:35:24.315223+00:00",
-  "pending_count": 1200,
+  "updated_at_utc": "2026-12-23T10:09:44.864196+00:00",
+  "pending_count": 1201,
   "pending": [
     {
       "title": "Solving complex problems with OpenAI o1 models",
@@ -67,6 +67,17 @@
       "topics": [
         "multimodal"
       ]
+    },
+    {
+      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+      "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+      "score": 24,
+      "fetched_at": "2026-12-23",
+      "source": "Wired",
+      "companies": [
+        "meta"
+      ],
+      "topics": []
     },
     {
       "title": "Millennium expands access to OpenAI models and expertise",
