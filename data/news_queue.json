@@ -1057,6 +1057,20 @@
       "topic": ""
     },
     {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "score": 36,
+      "fetched_at": "2026-12-24",
+      "source": "TechCrunch",
+      "companies": [
+        "openai",
+        "anthropic"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
       "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
       "url": "https://huggingface.co/blog/meta-muse-spark-open",
       "score": 35,
@@ -23461,7 +23475,7 @@
     {
       "date": "2026-12-24",
       "posts": 1,
-      "items_processed": 53533,
+      "items_processed": 55260,
       "estimated_tokens": 0
     }
   ]
