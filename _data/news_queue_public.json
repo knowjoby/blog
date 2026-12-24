@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T02:13:42.974037+00:00",
-  "pending_count": 1179,
+  "updated_at_utc": "2026-12-24T02:35:39.736764+00:00",
+  "pending_count": 1180,
   "pending": [
     {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -344,6 +344,17 @@
     {
       "title": "The full stack behind abundant intelligence",
       "url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
+      "score": 18,
+      "fetched_at": "2026-12-24",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "score": 18,
       "fetched_at": "2026-12-24",
       "source": "OpenAI",
