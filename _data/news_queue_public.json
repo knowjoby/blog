@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T10:08:33.477685+00:00",
-  "pending_count": 1158,
+  "updated_at_utc": "2026-12-26T10:36:06.325977+00:00",
+  "pending_count": 1159,
   "pending": [
     {
       "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
@@ -21,6 +21,17 @@
       "source": "OpenAI",
       "companies": [
         "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "score": 24,
+      "fetched_at": "2026-12-26",
+      "source": "Wired",
+      "companies": [
+        "google"
       ],
       "topics": []
     },
