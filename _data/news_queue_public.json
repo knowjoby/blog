@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T18:10:18.385572+00:00",
-  "pending_count": 1160,
+  "updated_at_utc": "2026-12-26T18:35:35.133636+00:00",
+  "pending_count": 1161,
   "pending": [
     {
       "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
@@ -232,6 +232,17 @@
         "perplexity"
       ],
       "topics": []
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "score": 12,
+      "fetched_at": "2026-12-26",
+      "source": "TechCrunch",
+      "companies": [],
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Sea's View on the Future of Agentic Software Development with Codex",
