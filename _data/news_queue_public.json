@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T10:36:06.325977+00:00",
-  "pending_count": 1159,
+  "updated_at_utc": "2026-12-26T11:07:47.937918+00:00",
+  "pending_count": 1160,
   "pending": [
     {
       "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
@@ -85,6 +85,17 @@
       "score": 24,
       "fetched_at": "2026-12-26",
       "source": "Hugging Face",
+      "companies": [
+        "meta"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+      "score": 18,
+      "fetched_at": "2026-12-26",
+      "source": "Wired",
       "companies": [
         "meta"
       ],
