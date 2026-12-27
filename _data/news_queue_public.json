@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T10:08:23.314358+00:00",
-  "pending_count": 1154,
+  "updated_at_utc": "2026-12-27T10:34:54.683508+00:00",
+  "pending_count": 1155,
   "pending": [
     {
       "title": "Introducing GPT-5.4 mini and nano",
@@ -107,6 +107,17 @@
       "source": "OpenAI",
       "companies": [
         "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "score": 18,
+      "fetched_at": "2026-12-27",
+      "source": "Wired",
+      "companies": [
+        "anthropic"
       ],
       "topics": []
     },
