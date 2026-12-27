@@ -8943,6 +8943,19 @@
       "topic": ""
     },
     {
+      "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "score": 24,
+      "fetched_at": "2026-12-27",
+      "source": "TechCrunch",
+      "companies": [
+        "google"
+      ],
+      "topics": [],
+      "company": "google",
+      "topic": ""
+    },
+    {
       "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
       "url": "https://huggingface.co/blog/webgpu-kernels",
       "score": 22,
@@ -23094,7 +23107,7 @@
     {
       "date": "2026-12-27",
       "posts": 0,
-      "items_processed": 69080,
+      "items_processed": 70807,
       "estimated_tokens": 0
     }
   ]
