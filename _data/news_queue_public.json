@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T18:11:38.520290+00:00",
-  "pending_count": 1148,
+  "updated_at_utc": "2026-12-29T18:36:30.218860+00:00",
+  "pending_count": 1149,
   "pending": [
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -139,6 +139,17 @@
       "source": "OpenAI",
       "companies": [
         "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "score": 24,
+      "fetched_at": "2026-12-29",
+      "source": "Google AI",
+      "companies": [
+        "google"
       ],
       "topics": []
     },
