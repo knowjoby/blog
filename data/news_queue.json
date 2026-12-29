@@ -482,6 +482,19 @@
       "topic": ""
     },
     {
+      "title": "Claude\u2019s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "score": 43,
+      "fetched_at": "2026-12-29",
+      "source": "The Verge",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": [],
+      "company": "anthropic",
+      "topic": ""
+    },
+    {
       "title": "How NVIDIA scales expertise with ChatGPT Work",
       "url": "https://openai.com/index/nvidia/chatgpt-work",
       "score": 42,
@@ -758,6 +771,19 @@
       ],
       "company": "",
       "topic": "agentic"
+    },
+    {
+      "title": "A guide to Congress\u2019 big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "score": 39,
+      "fetched_at": "2026-12-29",
+      "source": "The Verge",
+      "companies": [],
+      "topics": [
+        "regulation"
+      ],
+      "company": "",
+      "topic": "regulation"
     },
     {
       "title": "Introducing the OpenAI Safety Bug Bounty program",
@@ -22964,7 +22990,7 @@
     {
       "date": "2026-12-29",
       "posts": 0,
-      "items_processed": 46629,
+      "items_processed": 48356,
       "estimated_tokens": 0
     }
   ]

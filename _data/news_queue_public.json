@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T12:37:36.757989+00:00",
-  "pending_count": 1145,
+  "updated_at_utc": "2026-12-29T13:09:39.561944+00:00",
+  "pending_count": 1147,
   "pending": [
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -12,6 +12,28 @@
         "anthropic"
       ],
       "topics": []
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "score": 43,
+      "fetched_at": "2026-12-29",
+      "source": "The Verge",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": []
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "score": 39,
+      "fetched_at": "2026-12-29",
+      "source": "The Verge",
+      "companies": [],
+      "topics": [
+        "regulation"
+      ]
     },
     {
       "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
