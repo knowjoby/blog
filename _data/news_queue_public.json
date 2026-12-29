@@ -1,7 +1,18 @@
 {
-  "updated_at_utc": "2026-12-29T11:08:59.467055+00:00",
-  "pending_count": 1144,
+  "updated_at_utc": "2026-12-29T11:35:15.409938+00:00",
+  "pending_count": 1145,
   "pending": [
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "score": 49,
+      "fetched_at": "2026-12-29",
+      "source": "The Verge",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": []
+    },
     {
       "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
       "url": "https://huggingface.co/blog/meta-muse-spark-open",
