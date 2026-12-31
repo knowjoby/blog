@@ -1,36 +1,5 @@
 [
   {
-    "ran_at": "2026-12-30 20:05:19 IST",
-    "triggered_by": "Scheduled",
-    "candidates_found": 1,
-    "posts_created": 1,
-    "queued": 0,
-    "feeds": {
-      "ddg": {
-        "queries": 3,
-        "raw": 0,
-        "candidates": 1
-      },
-      "rss": {
-        "raw": 1727,
-        "feeds_total": 10,
-        "feeds_ok": 9,
-        "feeds_failed": 1,
-        "candidates": 1
-      }
-    },
-    "posts": [
-      {
-        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-        "file": "_posts/2026-12-30-googles-gemini-ai-code-breach-is-being-investigated-by-the-fbi.md",
-        "score": 51,
-        "tags": [
-          "google"
-        ]
-      }
-    ]
-  },
-  {
     "ran_at": "2026-12-30 20:39:05 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
@@ -1088,6 +1057,28 @@
   },
   {
     "ran_at": "2026-12-31 20:05:53 IST",
+    "triggered_by": "Scheduled",
+    "candidates_found": 0,
+    "posts_created": 0,
+    "queued": 0,
+    "feeds": {
+      "ddg": {
+        "queries": 3,
+        "raw": 0,
+        "candidates": 0
+      },
+      "rss": {
+        "raw": 1727,
+        "feeds_total": 10,
+        "feeds_ok": 9,
+        "feeds_failed": 1,
+        "candidates": 0
+      }
+    },
+    "posts": []
+  },
+  {
+    "ran_at": "2026-12-31 20:39:00 IST",
     "triggered_by": "Scheduled",
     "candidates_found": 0,
     "posts_created": 0,
