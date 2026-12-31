@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T18:35:11.632568+00:00",
-  "pending_count": 1118,
+  "updated_at_utc": "2026-12-31T19:07:38.014118+00:00",
+  "pending_count": 1119,
   "pending": [
     {
       "title": "2026’s biggest power play",
@@ -46,6 +46,17 @@
         "google"
       ],
       "topics": []
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "score": 17,
+      "fetched_at": "2026-12-31",
+      "source": "Hugging Face",
+      "companies": [],
+      "topics": [
+        "agentic"
+      ]
     },
     {
       "title": "Hugging Face Memo Series",
