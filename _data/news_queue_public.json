@@ -1,7 +1,40 @@
 {
-  "updated_at_utc": "2026-12-31T00:25:14.167673+00:00",
-  "pending_count": 1113,
+  "updated_at_utc": "2026-12-31T00:43:18.911762+00:00",
+  "pending_count": 1116,
   "pending": [
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "score": 18,
+      "fetched_at": "2026-12-31",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 18,
+      "fetched_at": "2026-12-31",
+      "source": "Google AI",
+      "companies": [
+        "google"
+      ],
+      "topics": []
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "score": 10,
+      "fetched_at": "2026-12-31",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": []
+    },
     {
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",

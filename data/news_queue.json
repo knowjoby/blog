@@ -13953,6 +13953,32 @@
       "topic": ""
     },
     {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "score": 18,
+      "fetched_at": "2026-12-31",
+      "source": "OpenAI",
+      "companies": [
+        "openai"
+      ],
+      "topics": [],
+      "company": "openai",
+      "topic": ""
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 18,
+      "fetched_at": "2026-12-31",
+      "source": "Google AI",
+      "companies": [
+        "google"
+      ],
+      "topics": [],
+      "company": "google",
+      "topic": ""
+    },
+    {
       "title": "Frontier AI regulation: Managing emerging risks to public safety",
       "url": "https://openai.com/index/frontier-ai-regulation",
       "score": 17,
@@ -14782,6 +14808,19 @@
       ],
       "topics": [],
       "company": "perplexity",
+      "topic": ""
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "score": 10,
+      "fetched_at": "2026-12-31",
+      "source": "Hugging Face",
+      "companies": [
+        "huggingface"
+      ],
+      "topics": [],
+      "company": "huggingface",
       "topic": ""
     }
   ],
@@ -22564,7 +22603,7 @@
     {
       "date": "2026-12-31",
       "posts": 0,
-      "items_processed": 1727,
+      "items_processed": 3454,
       "estimated_tokens": 0
     }
   ]
