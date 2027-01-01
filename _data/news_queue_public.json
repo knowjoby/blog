@@ -1,7 +1,18 @@
 {
-  "updated_at_utc": "2027-01-01T16:34:50.824102+00:00",
-  "pending_count": 1090,
+  "updated_at_utc": "2027-01-01T17:08:08.527465+00:00",
+  "pending_count": 1091,
   "pending": [
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "score": 49,
+      "fetched_at": "2027-01-01",
+      "source": "The Verge",
+      "companies": [
+        "anthropic"
+      ],
+      "topics": []
+    },
     {
       "title": "How NVIDIA scales expertise with ChatGPT Work",
       "url": "https://openai.com/index/nvidia/chatgpt-work",
